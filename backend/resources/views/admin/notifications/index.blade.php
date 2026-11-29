@@ -16,7 +16,7 @@
                 <x-ui.empty-state title="You're all caught up." description="No unread notifications. Show read to revisit earlier updates." />
             @endif
         @else
-            <ul class="space-y-4">
+            <ul class="space-y-4" data-notification-list>
                 @foreach ($notifications as $notification)
                     <li>
                         <x-notifications.item :notification="$notification" />

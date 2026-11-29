@@ -53,6 +53,7 @@
                     </div>
 
                     <div class="flex items-center gap-4">
+                    <div class="relative">
                         <a
                             href="{{ route($notificationInboxRoute) }}"
                             class="relative inline-flex h-10 w-10 items-center justify-center rounded-pill text-steel hover:bg-surface hover:text-ink"
@@ -73,6 +74,9 @@
                                 ])
                             >{{ $unreadNotificationCount }}</span>
                         </a>
+
+                        <x-notifications.popover :notifications="$notificationPopover" :inbox-route="$notificationInboxRoute" />
+                    </div>
 
                         <form method="POST" action="{{ route('theme.update') }}">
                             @csrf

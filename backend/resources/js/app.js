@@ -51,6 +51,66 @@ const NOTIFICATION_TOAST_MS = 6000;
 
 const notificationBell = document.querySelector('[data-notification-bell]');
 const notificationToasts = document.querySelector('[data-notification-toasts]');
+const notificationPopover = document.querySelector('[data-notification-popover]');
+
+if (notificationBell && notificationPopover) {
+    notificationBell.addEventListener('click', (event) => {
+        event.preventDefault();
+        notificationPopover.hidden = ! notificationPopover.hidden;
+    });
+
+    document.addEventListener('click', (event) => {
+        if (notificationPopover.hidden) {
+            return;
+        }
+
+        if (! event.target.closest('[data-notification-popover]') && ! event.target.closest('[data-notification-bell]')) {
+            notificationPopover.hidden = true;
+        }
+    });
+
+    document.addEventListener('keydown', (event) => {
+        if (event.key === 'Escape' && ! notificationPopover.hidden) {
+            notificationPopover.hidden = true;
+            notificationBell.focus({ preventScroll: true });
+        }
+    });
+
+    const markAllForm = notificationPopover.querySelector('[data-notification-mark-all-form]');
+
+    markAllForm?.addEventListener('submit', async (event) => {
+        event.preventDefault();
+
+        try {
+            const response = await fetch(markAllForm.action, {
+                method: 'POST',
+                body: new FormData(markAllForm),
+                headers: { Accept: 'application/json' },
+                credentials: 'same-origin',
+            });
+
+            if (! response.ok) {
+                markAllForm.submit();
+
+                return;
+            }
+
+            const data = await response.json();
+            const badge = notificationBell.querySelector('[data-notification-badge]');
+
+            if (badge) {
+                const count = Number(data.unread_count) || 0;
+                badge.textContent = String(count);
+                badge.classList.toggle('hidden', count === 0);
+                badge.classList.toggle('inline-flex', count > 0);
+            }
+
+            notificationPopover.querySelectorAll('.bg-brand-tag').forEach((dot) => dot.remove());
+        } catch {
+            markAllForm.submit();
+        }
+    });
+}
 
 if (notificationBell && notificationToasts) {
     const endpoint = notificationBell.dataset.notificationEndpoint;

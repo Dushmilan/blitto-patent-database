@@ -53,17 +53,20 @@ it('shows unread only by default and all with view=all', function () {
 
     $viewer = User::factory()->md()->create(['email' => 'md@pdn.ac.lk']);
 
-    $this->actingAs($viewer)
-        ->get('/admin/notifications')
-        ->assertOk()
-        ->assertSee('Unread item')
-        ->assertDontSee('Read item');
+    // Scope to the inbox list: the bell popover intentionally also shows
+    // recent read rows, so whole-page assertions would false-positive.
+    $listHtml = function ($response): string {
+        $html = $response->getContent();
+        $start = strpos($html, 'data-notification-list');
 
-    $this->actingAs($viewer)
-        ->get('/admin/notifications?view=all')
-        ->assertOk()
-        ->assertSee('Unread item')
-        ->assertSee('Read item');
+        return $start === false ? '' : substr($html, $start);
+    };
+
+    $default = $this->actingAs($viewer)->get('/admin/notifications')->assertOk();
+    expect($listHtml($default))->toContain('Unread item')->not->toContain('Read item');
+
+    $all = $this->actingAs($viewer)->get('/admin/notifications?view=all')->assertOk();
+    expect($listHtml($all))->toContain('Unread item')->toContain('Read item');
 });
 
 it('renders own notification detail and 404s for others', function () {
@@ -81,4 +84,21 @@ it('renders own notification detail and 404s for others', function () {
     $this->actingAs($viewer)
         ->get("/notifications/{$theirs->id}")
         ->assertNotFound();
+});
+
+it('renders a hidden popover with recent rows for signed-in viewers', function () {
+    makeTray81Notification('md@pdn.ac.lk', 'Popover newest', '2026-10-31 09:00:00');
+
+    $viewer = User::factory()->md()->create(['email' => 'md@pdn.ac.lk']);
+
+    $this->actingAs($viewer)
+        ->get('/admin/notifications')
+        ->assertOk()
+        ->assertSee('data-notification-popover', false)
+        ->assertSee('Popover newest')
+        ->assertSee('View all');
+});
+
+it('renders no popover markup for guests', function () {
+    $this->get('/login')->assertOk()->assertDontSee('data-notification-popover', false);
 });

@@ -72,6 +72,7 @@ class AppServiceProvider extends ServiceProvider
                 'notificationInboxRoute' => $viewer->role === 'user'
                     ? 'portal.notifications.index'
                     : 'admin.notifications.index',
+                'notificationPopover' => app(NotificationFeed::class)->latestForPopover($viewer),
             ]);
         });
 

@@ -19,7 +19,7 @@
             <ul class="space-y-4" data-notification-list>
                 @foreach ($notifications as $notification)
                     <li>
-                        <x-notifications.item :notification="$notification" />
+                        <x-notifications.item :notification="$notification" :link-subject="true" />
                     </li>
                 @endforeach
             </ul>

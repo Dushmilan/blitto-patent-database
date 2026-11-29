@@ -158,3 +158,21 @@ it('keeps mark-unread sticky against the auto-mark hook', function () {
         ->assertOk()
         ->assertSee('data-auto-mark-read', false);
 });
+
+it('links inbox subjects to their detail pages', function () {
+    $md = User::factory()->md()->create(['email' => 'md@pdn.ac.lk']);
+    $admin = makeTray81Notification('md@pdn.ac.lk', 'Admin link row', '2026-11-02 09:00:00');
+    $member = User::factory()->create(['email' => 'member@pdn.ac.lk']);
+    $portal = makeTray81Notification('member@pdn.ac.lk', 'Portal link row', '2026-11-02 09:00:00');
+
+    $adminHtml = $this->actingAs($md)->get('/admin/notifications')->assertOk()->getContent();
+    $portalHtml = $this->actingAs($member)->get('/user/notifications')->assertOk()->getContent();
+    $detailHtml = $this->actingAs($md)->get("/notifications/{$admin->id}")->assertOk()->getContent();
+
+    $listAfter = fn (string $html): string => substr($html, (int) strpos($html, 'data-notification-list'));
+    $detailAfter = fn (string $html): string => substr($html, (int) strpos($html, 'Back to notifications'));
+
+    expect($listAfter($adminHtml))->toContain('href="'.route('notifications.show', $admin).'"');
+    expect($listAfter($portalHtml))->toContain('href="'.route('notifications.show', $portal).'"');
+    expect($detailAfter($detailHtml))->not->toContain('href="'.route('notifications.show', $admin).'"');
+});

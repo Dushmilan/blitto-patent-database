@@ -1,4 +1,4 @@
-@props(['notification'])
+@props(['notification', 'linkSubject' => false])
 
 @php
     $isUnread = $notification->read_at === null;
@@ -11,7 +11,11 @@
                 <span class="mt-2 h-2 w-2 shrink-0 rounded-pill bg-brand-tag" aria-hidden="true"></span>
             @endif
             <h2 @class(['text-body-md text-ink', 'font-semibold' => $isUnread, 'font-medium' => ! $isUnread])>
-                {{ $notification->subject }}
+                @if ($linkSubject)
+                    <a href="{{ route('notifications.show', $notification) }}" class="underline">{{ $notification->subject }}</a>
+                @else
+                    {{ $notification->subject }}
+                @endif
             </h2>
         </div>
 

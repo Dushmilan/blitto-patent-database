@@ -52,6 +52,42 @@ const NOTIFICATION_TOAST_MS = 6000;
 const notificationBell = document.querySelector('[data-notification-bell]');
 const notificationToasts = document.querySelector('[data-notification-toasts]');
 const notificationPopover = document.querySelector('[data-notification-popover]');
+const notificationAutoMark = document.querySelector('[data-auto-mark-read]');
+
+if (notificationAutoMark) {
+    // Opening the detail page marks it read; the list and popover never do.
+    // The visible Mark-as-read button remains the no-JS fallback.
+    fetch(notificationAutoMark.action, {
+        method: 'POST',
+        body: new FormData(notificationAutoMark),
+        headers: { Accept: 'application/json' },
+        credentials: 'same-origin',
+    }).then(async (response) => {
+        if (! response.ok) {
+            return;
+        }
+
+        const data = await response.json();
+        const count = Number(data.unread_count);
+
+        if (! Number.isFinite(count) || ! notificationBell) {
+            return;
+        }
+
+        notificationBell.dataset.unread = String(count);
+        notificationBell.setAttribute('aria-label', `Notifications, ${count} unread`);
+
+        const badge = notificationBell.querySelector('[data-notification-badge]');
+
+        if (badge) {
+            badge.textContent = String(count);
+            badge.classList.toggle('hidden', count === 0);
+            badge.classList.toggle('inline-flex', count > 0);
+        }
+    }).catch(() => {
+        // Transient failure: the unread state simply persists.
+    });
+}
 
 if (notificationBell && notificationPopover) {
     notificationBell.addEventListener('click', (event) => {
@@ -159,7 +195,7 @@ if (notificationBell && notificationToasts) {
         body.textContent = notification.body;
 
         const view = document.createElement('a');
-        view.href = notificationBell.href;
+        view.href = endpoint.replace(/\/summary$/, `/${notification.id}`);
         view.className = 'mt-2 inline-block text-brand-tag underline';
         view.textContent = 'View';
 

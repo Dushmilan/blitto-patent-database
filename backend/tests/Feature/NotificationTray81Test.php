@@ -102,3 +102,21 @@ it('renders a hidden popover with recent rows for signed-in viewers', function (
 it('renders no popover markup for guests', function () {
     $this->get('/login')->assertOk()->assertDontSee('data-notification-popover', false);
 });
+
+it('exposes auto-mark hook on unread detail', function () {
+    $unread = makeTray81Notification('mine@pdn.ac.lk', 'Unread detail', '2026-10-31 09:00:00');
+    $read = makeTray81Notification('mine@pdn.ac.lk', 'Read detail', '2026-10-31 10:00:00', '2026-10-31 11:00:00');
+
+    $viewer = User::factory()->create(['email' => 'mine@pdn.ac.lk']);
+
+    $this->actingAs($viewer)
+        ->get("/notifications/{$unread->id}")
+        ->assertOk()
+        ->assertSee('data-auto-mark-read', false)
+        ->assertSee("/notifications/{$unread->id}/read", false);
+
+    $this->actingAs($viewer)
+        ->get("/notifications/{$read->id}")
+        ->assertOk()
+        ->assertDontSee('data-auto-mark-read', false);
+});

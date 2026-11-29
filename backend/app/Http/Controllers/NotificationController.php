@@ -93,7 +93,7 @@ final class NotificationController extends Controller
             return response()->json(['unread_count' => $feed->unreadCountFor($request->user())]);
         }
 
-        return back()->with('status', 'Notification marked as unread.');
+        return back()->with('status', 'Notification marked as unread.')->with('markedUnread', true);
     }
 
     public function destroy(Request $request, NotificationFeed $feed, string $notificationId): Response|RedirectResponse

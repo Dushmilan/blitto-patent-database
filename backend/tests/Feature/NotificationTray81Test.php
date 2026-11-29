@@ -133,3 +133,28 @@ it('exposes dialog semantics on the popover', function () {
         ->assertSee('aria-label="Notifications"', false)
         ->assertSee('aria-controls="notification-popover"', false);
 });
+
+it('keeps mark-unread sticky against the auto-mark hook', function () {
+    $viewer = User::factory()->create(['email' => 'reader@pdn.ac.lk']);
+    $notification = makeTray81Notification('reader@pdn.ac.lk', 'Sticky unread', '2026-11-01 09:00:00', '2026-11-01 10:00:00');
+
+    $this->actingAs($viewer)
+        ->patch("/notifications/{$notification->id}/unread")
+        ->assertRedirect();
+
+    expect($notification->fresh()->read_at)->toBeNull();
+
+    $landing = $this->actingAs($viewer)
+        ->get("/notifications/{$notification->id}")
+        ->assertOk()
+        ->assertDontSee('data-auto-mark-read', false)
+        ->assertSee('Mark as read', false);
+
+    expect($landing->getContent())->toContain('Notification marked as unread');
+
+    // single-shot: a fresh open auto-marks again
+    $this->actingAs($viewer)
+        ->get("/notifications/{$notification->id}")
+        ->assertOk()
+        ->assertSee('data-auto-mark-read', false);
+});

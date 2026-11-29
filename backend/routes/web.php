@@ -73,6 +73,8 @@ Route::get('/health', function () {
     ]);
 })->name('health');
 
+Route::get('/favicon.ico', fn () => response()->noContent())->name('favicon');
+
 Route::get('/login', LoginPageController::class)
     ->middleware('guest')
     ->name('login');

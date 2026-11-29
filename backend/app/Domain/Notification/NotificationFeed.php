@@ -16,13 +16,16 @@ final class NotificationFeed
 
     public const MAX_SUMMARY_ROWS = 5;
 
+    public const MAX_POPOVER_ROWS = 8;
+
     /**
      * @return Collection<int, Notification>
      */
-    public function forUser(User $user): Collection
+    public function forUser(User $user, bool $unreadOnly = false): Collection
     {
         return Notification::query()
             ->where('recipient_email', $user->email)
+            ->when($unreadOnly, static fn ($query) => $query->whereNull('read_at'))
             ->orderByDesc('sent_at')
             ->orderByDesc('id')
             ->limit(self::MAX_ROWS)
@@ -54,6 +57,28 @@ final class NotificationFeed
             ->orderByDesc('id')
             ->limit($limit)
             ->get();
+    }
+
+    /**
+     * @return Collection<int, Notification>
+     */
+    public function latestForPopover(User $user, int $limit = self::MAX_POPOVER_ROWS): Collection
+    {
+        $unread = $this->latestUnreadFor($user, $limit);
+
+        if ($unread->count() >= $limit) {
+            return $unread;
+        }
+
+        $read = Notification::query()
+            ->where('recipient_email', $user->email)
+            ->whereNotNull('read_at')
+            ->orderByDesc('sent_at')
+            ->orderByDesc('id')
+            ->limit($limit - $unread->count())
+            ->get();
+
+        return $unread->concat($read);
     }
 
     /**

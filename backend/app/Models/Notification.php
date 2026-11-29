@@ -6,7 +6,7 @@ use Illuminate\Database\Eloquent\Attributes\Fillable;
 use Illuminate\Database\Eloquent\Concerns\HasUuids;
 use Illuminate\Database\Eloquent\Model;
 
-#[Fillable(['recipient_email', 'subject', 'body', 'kind'])]
+#[Fillable(['recipient_email', 'subject', 'body', 'kind', 'read_at'])]
 class Notification extends Model
 {
     use HasUuids;

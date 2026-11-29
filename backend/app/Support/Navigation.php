@@ -31,6 +31,7 @@ final class Navigation
         $items = [
             ['label' => 'Overview', 'route' => 'admin.dashboard', 'active' => 'admin.dashboard'],
             ['label' => 'Patents', 'route' => 'admin.patents.index', 'active' => 'admin.patents.*'],
+            ['label' => 'Notifications', 'route' => 'admin.notifications.index', 'active' => 'admin.notifications.*'],
         ];
 
         if ($role->can(Ability::MANAGE_USERS)) {

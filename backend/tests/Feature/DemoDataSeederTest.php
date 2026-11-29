@@ -1,12 +1,17 @@
 <?php
 
+use App\Domain\Lifecycle\ApplicationStatus;
 use App\Domain\Vault\DocumentService;
 use App\Models\Application;
 use App\Models\AuditLog;
 use App\Models\Deadline;
+use App\Models\DefectSheet;
 use App\Models\Document;
+use App\Models\FilingRecord;
 use App\Models\Inventor;
 use App\Models\Notification;
+use App\Models\OfficeAction;
+use App\Models\Response;
 use App\Models\StatusHistory;
 use App\Models\User;
 use Database\Seeders\DatabaseSeeder;
@@ -220,13 +225,29 @@ it('imports the shipped dev-data snapshot', function () {
 
     $this->seed(DemoDataSeeder::class);
 
-    expect(User::query()->count())->toBe(4)
-        ->and(Application::query()->count())->toBe(3)
-        ->and(Deadline::query()->count())->toBe(2)
-        ->and(Notification::query()->count())->toBe(5)
-        ->and(Document::query()->count())->toBe(2)
-        // 2 restored from the snapshot plus one create_user row per account.
-        ->and(AuditLog::query()->count())->toBe(6);
+    expect(User::query()->count())->toBe(5)
+        ->and(Application::query()->count())->toBe(13)
+        ->and(Deadline::query()->count())->toBe(16)
+        ->and(Notification::query()->count())->toBe(18)
+        ->and(Document::query()->count())->toBe(10)
+        ->and(FilingRecord::query()->count())->toBe(12)
+        ->and(DefectSheet::query()->count())->toBe(6)
+        ->and(OfficeAction::query()->count())->toBe(4)
+        ->and(Response::query()->count())->toBe(1)
+        // 15 restored from the snapshot plus one create_user row per account.
+        ->and(AuditLog::query()->count())->toBe(20);
+
+    $statuses = Application::query()->pluck('status')->unique()->sort()->values()->all();
+
+    expect($statuses)->toBe(collect(ApplicationStatus::cases())
+        ->map(fn (ApplicationStatus $status): string => $status->value)
+        ->sort()
+        ->values()
+        ->all());
+
+    expect(Deadline::query()->pluck('status')->unique()->sort()->values()->all())
+        ->toBe(['MET', 'MISSED', 'OPEN'])
+        ->and(StatusHistory::query()->where('reason', '')->count())->toBe(0);
 });
 
 it('refuses to seed demo data outside local and testing', function () {

@@ -53,6 +53,27 @@
                     </div>
 
                     <div class="flex items-center gap-4">
+                        <a
+                            href="{{ route($notificationInboxRoute) }}"
+                            class="relative inline-flex h-10 w-10 items-center justify-center rounded-pill text-steel hover:bg-surface hover:text-ink"
+                            aria-label="Notifications, {{ $unreadNotificationCount }} unread"
+                            data-notification-bell
+                            data-unread="{{ $unreadNotificationCount }}"
+                            data-notification-endpoint="{{ route('notifications.summary') }}"
+                        >
+                            <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M14.857 17.082a23.848 23.848 0 0 0 5.454-1.31A8.967 8.967 0 0 1 18 9.75V9A6 6 0 0 0 6 9v.75a8.967 8.967 0 0 1-2.312 6.022c1.733.64 3.56 1.085 5.455 1.31m5.714 0a24.255 24.255 0 0 1-5.714 0m5.714 0a3 3 0 1 1-5.714 0" />
+                            </svg>
+                            <span
+                                data-notification-badge
+                                @class([
+                                    'absolute -right-0.5 -top-0.5 h-5 min-w-5 items-center justify-center rounded-pill bg-brand-error px-1 text-micro font-semibold leading-none text-canvas',
+                                    'inline-flex' => $unreadNotificationCount > 0,
+                                    'hidden' => $unreadNotificationCount === 0,
+                                ])
+                            >{{ $unreadNotificationCount }}</span>
+                        </a>
+
                         <form method="POST" action="{{ route('theme.update') }}">
                             @csrf
                             <input type="hidden" name="theme" value="{{ $theme === 'dark' ? 'light' : 'dark' }}">
@@ -82,6 +103,13 @@
                     University of Peradeniya &middot; Technology Transfer Office
                 </footer>
             </div>
+
+            <div
+                data-notification-toasts
+                aria-live="polite"
+                aria-atomic="false"
+                class="pointer-events-none fixed bottom-4 right-4 z-50 flex w-[calc(100%-2rem)] max-w-sm flex-col gap-2"
+            ></div>
         </div>
     </body>
 </html>

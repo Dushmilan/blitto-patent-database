@@ -7,6 +7,7 @@ use App\Domain\Authorization\InvalidInstitutionEmail;
 use App\Domain\Notification\ArrayMailChannel;
 use App\Domain\Notification\LaravelMailChannel;
 use App\Domain\Notification\MailChannel;
+use App\Domain\Notification\NotificationFeed;
 use App\Domain\Notification\UnsupportedMailChannel;
 use App\Domain\Vault\DocumentStore;
 use App\Domain\Vault\LocalDocumentStore;
@@ -57,6 +58,21 @@ class AppServiceProvider extends ServiceProvider
     {
         View::composer('*', function (ViewInstance $view): void {
             $view->with('theme', Theme::fromRequest(request()));
+        });
+
+        View::composer('components.layouts.app', function (ViewInstance $view): void {
+            $viewer = auth()->user();
+
+            if ($viewer === null) {
+                return;
+            }
+
+            $view->with([
+                'unreadNotificationCount' => app(NotificationFeed::class)->unreadCountFor($viewer),
+                'notificationInboxRoute' => $viewer->role === 'user'
+                    ? 'portal.notifications.index'
+                    : 'admin.notifications.index',
+            ]);
         });
 
         // Fail closed: only trust BLITTODB_ENVIRONMENT as "local" when the app

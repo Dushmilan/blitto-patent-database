@@ -1,6 +1,7 @@
 <?php
 
 use App\Http\Controllers\Admin\DashboardController;
+use App\Http\Controllers\Admin\NotificationController as AdminNotificationController;
 use App\Http\Controllers\Admin\PatentController;
 use App\Http\Controllers\Admin\UserListController;
 use App\Http\Controllers\AnalyticsController;
@@ -36,6 +37,30 @@ Route::get('/notifications', NotificationController::class)
     ->middleware('auth')
     ->name('notifications.index');
 
+Route::get('/notifications/summary', [NotificationController::class, 'summary'])
+    ->middleware('auth')
+    ->name('notifications.summary');
+
+Route::post('/notifications/read', [NotificationController::class, 'markRead'])
+    ->middleware('auth')
+    ->name('notifications.read');
+
+Route::patch('/notifications/{notificationId}/read', [NotificationController::class, 'markOneRead'])
+    ->middleware('auth')
+    ->name('notifications.mark-read');
+
+Route::patch('/notifications/{notificationId}/unread', [NotificationController::class, 'markOneUnread'])
+    ->middleware('auth')
+    ->name('notifications.mark-unread');
+
+Route::delete('/notifications', [NotificationController::class, 'clear'])
+    ->middleware('auth')
+    ->name('notifications.clear');
+
+Route::delete('/notifications/{notificationId}', [NotificationController::class, 'destroy'])
+    ->middleware('auth')
+    ->name('notifications.destroy');
+
 Route::get('/health', function () {
     return response()->json([
         'status' => 'ok',
@@ -55,6 +80,7 @@ Route::middleware(['auth', 'role:director,md'])->prefix('admin')->group(function
     Route::get('/', DashboardController::class)->name('admin.dashboard');
     Route::get('/patents', [PatentController::class, 'index'])->name('admin.patents.index');
     Route::get('/patents/create', [PatentController::class, 'create'])->name('admin.patents.create');
+    Route::get('/notifications', AdminNotificationController::class)->name('admin.notifications.index');
     Route::get('/users', UserListController::class)->middleware('role:md')->name('admin.users.index');
     Route::get('/patents/{applicationId}', [PatentController::class, 'show'])->name('admin.patents.show');
 });

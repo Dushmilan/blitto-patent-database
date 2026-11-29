@@ -1,24 +1,25 @@
 <x-layouts.app :title="'Notifications'">
     <div class="space-y-6">
-        <div>
-            <h1 class="text-heading-3 font-semibold text-ink">Notifications</h1>
-            <p class="mt-1 text-body-sm text-steel">Updates about your patents, newest first.</p>
+        <div class="flex flex-wrap items-start justify-between gap-4">
+            <div>
+                <h1 class="text-heading-3 font-semibold text-ink">Notifications</h1>
+                <p class="mt-1 text-body-sm text-steel">Updates about your patents, newest first.</p>
+            </div>
+
+            <x-notifications.toolbar :unread-count="$unreadCount" :total-count="$totalCount" :view="$view" />
         </div>
 
         @if ($notifications->isEmpty())
-            <x-ui.empty-state title="No notifications yet." description="Status changes will appear here." />
+            @if ($totalCount === 0)
+                <x-ui.empty-state title="No notifications yet." description="Status changes will appear here." />
+            @else
+                <x-ui.empty-state title="You're all caught up." description="No unread notifications. Show read to revisit earlier updates." />
+            @endif
         @else
-            <ul class="space-y-4">
+            <ul class="space-y-4" data-notification-list>
                 @foreach ($notifications as $notification)
                     <li>
-                        <x-ui.card>
-                            <div class="flex flex-wrap items-start justify-between gap-3">
-                                <h2 class="text-body-md font-medium text-ink">{{ $notification->subject }}</h2>
-                                <x-ui.badge tone="info">{{ $notification->kind }}</x-ui.badge>
-                            </div>
-                            <p class="mt-2 whitespace-pre-line text-body-sm text-slate">{{ $notification->body }}</p>
-                            <p class="mt-2 text-caption text-steel">{{ $notification->sent_at?->toDayDateTimeString() }}</p>
-                        </x-ui.card>
+                        <x-notifications.item :notification="$notification" :link-subject="true" />
                     </li>
                 @endforeach
             </ul>

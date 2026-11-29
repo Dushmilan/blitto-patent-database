@@ -9,9 +9,13 @@ use App\Domain\Vault\DocumentStore;
 use App\Models\Application;
 use App\Models\AuditLog;
 use App\Models\Deadline;
+use App\Models\DefectSheet;
 use App\Models\Document;
+use App\Models\FilingRecord;
 use App\Models\Inventor;
 use App\Models\Notification;
+use App\Models\OfficeAction;
+use App\Models\Response;
 use App\Models\StatusHistory;
 use Illuminate\Database\Seeder;
 use RuntimeException;
@@ -51,6 +55,10 @@ final class DemoDataSeeder extends Seeder
         $applications = $this->importApplications((array) ($snapshot['application_intake'] ?? []), $emails, $overrides);
 
         $this->importDeadlines((array) ($snapshot['docketing'] ?? []));
+        $this->importOfficeActions((array) ($snapshot['prosecution'] ?? []));
+        $this->importResponses((array) ($snapshot['prosecution'] ?? []));
+        $this->importFilingRecords((array) ($snapshot['filing_workflow'] ?? []));
+        $this->importDefectSheets((array) ($snapshot['filing_workflow'] ?? []));
         $this->importNotifications((array) ($snapshot['notification'] ?? []));
         $this->importAuditRows((array) ($snapshot['audit'] ?? []));
         $this->importDocuments((array) ($snapshot['document_vault'] ?? []));
@@ -214,9 +222,7 @@ final class DemoDataSeeder extends Seeder
                     'old_status' => $entry['old_status'] ?? null,
                     'new_status' => (string) $entry['new_status'],
                     'changed_by' => (string) $entry['changed_by'],
-                    // The snapshot predates status_history.reason, which is NOT
-                    // NULL with no default.
-                    'reason' => '',
+                    'reason' => (string) ($entry['reason'] ?? ''),
                 ]);
                 $entryRow->changed_at = $entry['changed_at'] ?? null;
                 $entryRow->save();
@@ -242,6 +248,77 @@ final class DemoDataSeeder extends Seeder
             ]);
             $deadline->created_at = $row['created_at'] ?? null;
             $deadline->save();
+        }
+    }
+
+    /** @param array<string, mixed> $prosecution */
+    private function importOfficeActions(array $prosecution): void
+    {
+        foreach ((array) ($prosecution['actions'] ?? []) as $id => $row) {
+            $action = OfficeAction::query()->find((string) $id) ?? new OfficeAction;
+            $action->id = (string) $id;
+            $action->fill([
+                'application_id' => (string) $row['application_id'],
+                'kind' => (string) $row['kind'],
+                'body' => (string) $row['body'],
+            ]);
+            $action->received_at = $row['received_at'] ?? null;
+            $action->save();
+        }
+    }
+
+    /** @param array<string, mixed> $prosecution */
+    private function importResponses(array $prosecution): void
+    {
+        foreach ((array) ($prosecution['responses'] ?? []) as $id => $row) {
+            $response = Response::query()->find((string) $id) ?? new Response;
+            $response->id = (string) $id;
+            $response->fill([
+                'application_id' => (string) $row['application_id'],
+                'office_action_id' => (string) $row['office_action_id'],
+                'body' => (string) $row['body'],
+            ]);
+            $response->filed_at = $row['filed_at'] ?? null;
+            $response->save();
+        }
+    }
+
+    /** @param array<string, mixed> $filingWorkflow */
+    private function importFilingRecords(array $filingWorkflow): void
+    {
+        foreach ((array) ($filingWorkflow['records'] ?? []) as $id => $row) {
+            $record = FilingRecord::query()->find((string) $id) ?? new FilingRecord;
+            $record->id = (string) $id;
+            $record->fill([
+                'application_id' => (string) $row['application_id'],
+                'filed_date' => $row['filed_date'] ?? null,
+                'filed_by' => (string) ($row['filed_by'] ?? ''),
+                'nipo_acknowledged_at' => $row['nipo_acknowledged_at'] ?? null,
+                'nipo_acknowledged_by' => $row['nipo_acknowledged_by'] ?? null,
+                'defect_sheet_count' => (int) ($row['defect_sheet_count'] ?? 0),
+                'granted_at' => $row['granted_at'] ?? null,
+                'granted_by' => $row['granted_by'] ?? null,
+                'patent_number' => $row['patent_number'] ?? null,
+                'rejected_at' => $row['rejected_at'] ?? null,
+                'rejected_by' => $row['rejected_by'] ?? null,
+            ]);
+            $record->save();
+        }
+    }
+
+    /** @param array<string, mixed> $filingWorkflow */
+    private function importDefectSheets(array $filingWorkflow): void
+    {
+        foreach ((array) ($filingWorkflow['defect_sheets'] ?? []) as $id => $row) {
+            $sheet = DefectSheet::query()->find((string) $id) ?? new DefectSheet;
+            $sheet->id = (string) $id;
+            $sheet->fill([
+                'application_id' => (string) $row['application_id'],
+                'sheet_number' => (int) $row['sheet_number'],
+                'description' => (string) $row['description'],
+            ]);
+            $sheet->created_at = $row['created_at'] ?? null;
+            $sheet->save();
         }
     }
 

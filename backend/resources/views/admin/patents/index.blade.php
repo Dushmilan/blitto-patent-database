@@ -17,7 +17,7 @@
 
             <div>
                 <label for="status" class="mb-1 block text-body-sm font-medium text-ink">Status</label>
-                <select id="status" name="status" class="rounded-input border border-hairline bg-canvas px-3 py-2 text-body-md text-ink">
+                <select id="status" name="status" data-auto-submit class="rounded-input border border-hairline bg-canvas px-3 py-2 text-body-md text-ink">
                     <option value="all" @selected($status === 'all')>All statuses</option>
                     @foreach ($statuses as $case)
                         <option value="{{ $case->value }}" @selected($status === $case->value)>{{ ucfirst(strtolower(str_replace('_', ' ', $case->value))) }}</option>
@@ -25,7 +25,6 @@
                 </select>
             </div>
 
-            <x-ui.button variant="secondary" type="submit">Filter</x-ui.button>
             <a href="{{ route('admin.patents.index') }}" class="text-body-sm text-steel underline">Clear</a>
         </form>
 

@@ -45,6 +45,21 @@ it('filters by status and by free text', function () {
         ->assertOk()->assertSee('Crop Sensor')->assertDontSee('Solar Membrane');
 });
 
+it('applies the status filter as soon as the dropdown changes', function () {
+    $this->actingAs(User::factory()->director()->create())
+        ->get('/admin/patents')
+        ->assertOk()
+        ->assertSee('id="status"', false)
+        ->assertSee('data-auto-submit', false);
+});
+
+it('does not render a filter button because the dropdown applies on change', function () {
+    $this->actingAs(User::factory()->director()->create())
+        ->get('/admin/patents')
+        ->assertOk()
+        ->assertDontSee('Filter</button>', false);
+});
+
 it('paginates fifteen rows per page', function () {
     foreach (range(1, 16) as $index) {
         makeApplication(

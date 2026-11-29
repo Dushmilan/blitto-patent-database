@@ -11,9 +11,15 @@ final class NotificationController extends Controller
 {
     public function __invoke(Request $request, NotificationFeed $feed): View
     {
+        $viewer = $request->user();
+        $view = $request->query('view') === 'all' ? 'all' : 'unread';
+
         return view('portal.notifications.index', [
-            'viewer' => $request->user(),
-            'notifications' => $feed->forUser($request->user()),
+            'viewer' => $viewer,
+            'notifications' => $feed->forUser($viewer, $view !== 'all'),
+            'unreadCount' => $feed->unreadCountFor($viewer),
+            'totalCount' => $feed->countFor($viewer),
+            'view' => $view,
         ]);
     }
 }

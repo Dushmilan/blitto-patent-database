@@ -29,13 +29,21 @@
         "role": "user",
         "user_code": null,
         "created_at": "2026-09-09T08:56:40.868786Z"
+      },
+      "10ad4fbf-b36e-54a5-8e7f-f1cde0ac0b30": {
+        "id": "10ad4fbf-b36e-54a5-8e7f-f1cde0ac0b30",
+        "email": "user-c@pdn.ac.lk",
+        "role": "user",
+        "user_code": null,
+        "created_at": "2026-01-15T09:00:00Z"
       }
     },
     "passwords": {
       "c8b98a6d-ca30-434c-be19-34d2daf9bbfb": "mdpw-123",
       "0bd1a651-597c-4541-b71d-edb9176e1e40": "dirpw-123",
       "d062b5df-93e1-4f07-a65c-da3675cf91e8": "userapw-123",
-      "a6eb81da-adfc-44c7-921c-78685f398f51": "userbpw-123"
+      "a6eb81da-adfc-44c7-921c-78685f398f51": "userbpw-123",
+      "10ad4fbf-b36e-54a5-8e7f-f1cde0ac0b30": "usercpw-123"
     }
   },
   "application_intake": {
@@ -93,6 +101,190 @@
         "technology_area": "",
         "created_at": "2026-09-09T08:56:40.868937Z",
         "updated_at": "2026-09-09T08:56:40.869119Z"
+      },
+      "ec45a4fd-e329-51f6-b706-ce4edf9eaf0f": {
+        "id": "ec45a4fd-e329-51f6-b706-ce4edf9eaf0f",
+        "title": "Smart Grid Load Balancer",
+        "inventor_name": "User B",
+        "inventor_email": "user-b@pdn.ac.lk",
+        "inventors": [
+          {
+            "inventor_name": "User B",
+            "inventor_email": "user-b@pdn.ac.lk"
+          }
+        ],
+        "status": "FILED",
+        "application_number": "LK/P/2026/0004",
+        "nipo_reference": "NIPO/2026/0004",
+        "technology_area": "Smart Grids",
+        "created_at": "2026-10-21T09:00:00Z",
+        "updated_at": "2026-10-21T09:00:00Z"
+      },
+      "a20404a2-eac5-57d6-ad9a-6712c65651b5": {
+        "id": "a20404a2-eac5-57d6-ad9a-6712c65651b5",
+        "title": "Low-Cost Water Purifier",
+        "inventor_name": "User A",
+        "inventor_email": "user-a@pdn.ac.lk",
+        "inventors": [
+          {
+            "inventor_name": "User A",
+            "inventor_email": "user-a@pdn.ac.lk"
+          },
+          {
+            "inventor_name": "User C",
+            "inventor_email": "user-c@pdn.ac.lk"
+          }
+        ],
+        "status": "PUBLISHED",
+        "application_number": "LK/P/2026/0005",
+        "nipo_reference": "NIPO/2026/0005",
+        "technology_area": "Water Treatment",
+        "created_at": "2026-06-01T09:00:00Z",
+        "updated_at": "2026-09-01T09:00:00Z"
+      },
+      "377fcf7d-03d8-5102-bbde-0595af178fe4": {
+        "id": "377fcf7d-03d8-5102-bbde-0595af178fe4",
+        "title": "Banana Fibre Composite",
+        "inventor_name": "User B",
+        "inventor_email": "user-b@pdn.ac.lk",
+        "inventors": [
+          {
+            "inventor_name": "User B",
+            "inventor_email": "user-b@pdn.ac.lk"
+          }
+        ],
+        "status": "ACKNOWLEDGED",
+        "application_number": "LK/P/2026/0006",
+        "nipo_reference": "NIPO/2026/0006",
+        "technology_area": "Advanced Materials",
+        "created_at": "2026-09-15T09:00:00Z",
+        "updated_at": "2026-09-25T09:00:00Z"
+      },
+      "8968c680-c9ae-5422-9353-33fa782c0234": {
+        "id": "8968c680-c9ae-5422-9353-33fa782c0234",
+        "title": "Rice Husk Biochar Reactor",
+        "inventor_name": "User A",
+        "inventor_email": "user-a@pdn.ac.lk",
+        "inventors": [
+          {
+            "inventor_name": "User A",
+            "inventor_email": "user-a@pdn.ac.lk"
+          }
+        ],
+        "status": "EXAMINATION",
+        "application_number": "LK/P/2026/0007",
+        "nipo_reference": "NIPO/2026/0007",
+        "technology_area": "Renewable Energy",
+        "created_at": "2026-04-10T09:00:00Z",
+        "updated_at": "2026-10-11T09:00:00Z"
+      },
+      "84863da9-1d13-574b-b6e2-0ec4a7129bae": {
+        "id": "84863da9-1d13-574b-b6e2-0ec4a7129bae",
+        "title": "IoT Soil Moisture Sensor",
+        "inventor_name": "User C",
+        "inventor_email": "user-c@pdn.ac.lk",
+        "inventors": [
+          {
+            "inventor_name": "User C",
+            "inventor_email": "user-c@pdn.ac.lk"
+          }
+        ],
+        "status": "DEFECT_SHEET_1",
+        "application_number": "LK/P/2026/0008",
+        "nipo_reference": "NIPO/2026/0008",
+        "technology_area": "AgriTech",
+        "created_at": "2026-07-20T09:00:00Z",
+        "updated_at": "2026-10-01T09:00:00Z"
+      },
+      "cb2a9280-831a-5b74-be2d-3e71aabf250b": {
+        "id": "cb2a9280-831a-5b74-be2d-3e71aabf250b",
+        "title": "Wearable ECG Patch",
+        "inventor_name": "User A",
+        "inventor_email": "user-a@pdn.ac.lk",
+        "inventors": [
+          {
+            "inventor_name": "User A",
+            "inventor_email": "user-a@pdn.ac.lk"
+          }
+        ],
+        "status": "DEFECT_SHEET_2",
+        "application_number": "LK/P/2026/0009",
+        "nipo_reference": "NIPO/2026/0009",
+        "technology_area": "Medical Devices",
+        "created_at": "2026-05-01T09:00:00Z",
+        "updated_at": "2026-09-01T09:00:00Z"
+      },
+      "b32ba232-bf86-5e0b-b357-0877259ceeff": {
+        "id": "b32ba232-bf86-5e0b-b357-0877259ceeff",
+        "title": "Battery Thermal Management",
+        "inventor_name": "User B",
+        "inventor_email": "user-b@pdn.ac.lk",
+        "inventors": [
+          {
+            "inventor_name": "User B",
+            "inventor_email": "user-b@pdn.ac.lk"
+          }
+        ],
+        "status": "DEFECT_SHEET_3",
+        "application_number": "LK/P/2026/0010",
+        "nipo_reference": "NIPO/2026/0010",
+        "technology_area": "Energy Storage",
+        "created_at": "2026-02-01T09:00:00Z",
+        "updated_at": "2026-07-01T09:00:00Z"
+      },
+      "41249d9f-90c7-5424-bfc9-90a1eb93a94d": {
+        "id": "41249d9f-90c7-5424-bfc9-90a1eb93a94d",
+        "title": "Automated Tea Plucker",
+        "inventor_name": "User C",
+        "inventor_email": "user-c@pdn.ac.lk",
+        "inventors": [
+          {
+            "inventor_name": "User C",
+            "inventor_email": "user-c@pdn.ac.lk"
+          }
+        ],
+        "status": "REJECTED",
+        "application_number": "LK/P/2026/0011",
+        "nipo_reference": "NIPO/2026/0011",
+        "technology_area": "AgriTech",
+        "created_at": "2026-03-01T09:00:00Z",
+        "updated_at": "2026-10-15T09:00:00Z"
+      },
+      "b83521b4-af7f-5b13-8e7c-5a6d83f27412": {
+        "id": "b83521b4-af7f-5b13-8e7c-5a6d83f27412",
+        "title": "Hybrid Solar Dryer",
+        "inventor_name": "User B",
+        "inventor_email": "user-b@pdn.ac.lk",
+        "inventors": [
+          {
+            "inventor_name": "User B",
+            "inventor_email": "user-b@pdn.ac.lk"
+          }
+        ],
+        "status": "MAINTENANCE",
+        "application_number": "LK/P/2025/0012",
+        "nipo_reference": "NIPO/2025/0012",
+        "technology_area": "Renewable Energy",
+        "created_at": "2025-11-01T09:00:00Z",
+        "updated_at": "2026-09-01T09:00:00Z"
+      },
+      "228f848b-8517-5ff5-a86b-2d0be4a0b1bb": {
+        "id": "228f848b-8517-5ff5-a86b-2d0be4a0b1bb",
+        "title": "Coconut Shell Activated Carbon",
+        "inventor_name": "User A",
+        "inventor_email": "user-a@pdn.ac.lk",
+        "inventors": [
+          {
+            "inventor_name": "User A",
+            "inventor_email": "user-a@pdn.ac.lk"
+          }
+        ],
+        "status": "GRANTED",
+        "application_number": "LK/P/2025/0013",
+        "nipo_reference": "NIPO/2025/0013",
+        "technology_area": "Advanced Materials",
+        "created_at": "2024-11-01T09:00:00Z",
+        "updated_at": "2025-06-01T09:00:00Z"
       }
     },
     "history": {
@@ -103,7 +295,8 @@
           "old_status": "DRAFT",
           "new_status": "GRANTED",
           "changed_by": "md@pdn.ac.lk",
-          "changed_at": "2026-09-09T08:56:40.869062Z"
+          "changed_at": "2026-09-09T08:56:40.869062Z",
+          "reason": "Patent granted (LK/P/2026/0002)"
         }
       ],
       "59867f8c-7132-4e4b-8086-5738553875fa": [
@@ -113,14 +306,369 @@
           "old_status": "DRAFT",
           "new_status": "GRANTED",
           "changed_by": "md@pdn.ac.lk",
-          "changed_at": "2026-09-09T08:56:40.869128Z"
+          "changed_at": "2026-09-09T08:56:40.869128Z",
+          "reason": "Patent granted (LK/P/2026/0003)"
+        }
+      ],
+      "ec45a4fd-e329-51f6-b706-ce4edf9eaf0f": [
+        {
+          "id": "d4abd1c5-d0c6-5cd0-9431-e2e2abd8b17b",
+          "application_id": "ec45a4fd-e329-51f6-b706-ce4edf9eaf0f",
+          "old_status": "DRAFT",
+          "new_status": "FILED",
+          "changed_by": "director@pdn.ac.lk",
+          "reason": "Application filed with NIPO",
+          "changed_at": "2026-10-21T09:00:00Z"
+        }
+      ],
+      "a20404a2-eac5-57d6-ad9a-6712c65651b5": [
+        {
+          "id": "b93e49d7-16fd-548d-bf35-ab279cbd1187",
+          "application_id": "a20404a2-eac5-57d6-ad9a-6712c65651b5",
+          "old_status": "DRAFT",
+          "new_status": "FILED",
+          "changed_by": "director@pdn.ac.lk",
+          "reason": "Application filed with NIPO",
+          "changed_at": "2026-06-01T09:00:00Z"
+        },
+        {
+          "id": "e460e617-5b18-5c90-8aaf-6cfece835cd6",
+          "application_id": "a20404a2-eac5-57d6-ad9a-6712c65651b5",
+          "old_status": "FILED",
+          "new_status": "PUBLISHED",
+          "changed_by": "director@pdn.ac.lk",
+          "reason": "Published in the NIPO gazette",
+          "changed_at": "2026-09-01T09:00:00Z"
+        }
+      ],
+      "377fcf7d-03d8-5102-bbde-0595af178fe4": [
+        {
+          "id": "c0845ad5-1ae2-5239-8440-b366ddca2359",
+          "application_id": "377fcf7d-03d8-5102-bbde-0595af178fe4",
+          "old_status": "DRAFT",
+          "new_status": "FILED",
+          "changed_by": "director@pdn.ac.lk",
+          "reason": "Application filed with NIPO",
+          "changed_at": "2026-09-15T09:00:00Z"
+        },
+        {
+          "id": "b214a499-add9-59ac-b890-20e05c3ee695",
+          "application_id": "377fcf7d-03d8-5102-bbde-0595af178fe4",
+          "old_status": "FILED",
+          "new_status": "ACKNOWLEDGED",
+          "changed_by": "director@pdn.ac.lk",
+          "reason": "NIPO acknowledgement recorded",
+          "changed_at": "2026-09-25T09:00:00Z"
+        }
+      ],
+      "8968c680-c9ae-5422-9353-33fa782c0234": [
+        {
+          "id": "8cd4f778-7082-58e3-846f-69d50ba34199",
+          "application_id": "8968c680-c9ae-5422-9353-33fa782c0234",
+          "old_status": "DRAFT",
+          "new_status": "FILED",
+          "changed_by": "director@pdn.ac.lk",
+          "reason": "Application filed with NIPO",
+          "changed_at": "2026-04-10T09:00:00Z"
+        },
+        {
+          "id": "50d3f9e8-2de1-567f-ba92-a6939160c795",
+          "application_id": "8968c680-c9ae-5422-9353-33fa782c0234",
+          "old_status": "FILED",
+          "new_status": "ACKNOWLEDGED",
+          "changed_by": "director@pdn.ac.lk",
+          "reason": "NIPO acknowledgement recorded",
+          "changed_at": "2026-04-25T09:00:00Z"
+        },
+        {
+          "id": "5ce81e09-9db7-53bc-b99b-ea242171c585",
+          "application_id": "8968c680-c9ae-5422-9353-33fa782c0234",
+          "old_status": "ACKNOWLEDGED",
+          "new_status": "EXAMINATION",
+          "changed_by": "director@pdn.ac.lk",
+          "reason": "Entered substantive examination",
+          "changed_at": "2026-10-11T09:00:00Z"
+        }
+      ],
+      "84863da9-1d13-574b-b6e2-0ec4a7129bae": [
+        {
+          "id": "2911b10d-9c3d-5692-9a0a-8b4e80b6bc9d",
+          "application_id": "84863da9-1d13-574b-b6e2-0ec4a7129bae",
+          "old_status": "DRAFT",
+          "new_status": "FILED",
+          "changed_by": "director@pdn.ac.lk",
+          "reason": "Application filed with NIPO",
+          "changed_at": "2026-07-20T09:00:00Z"
+        },
+        {
+          "id": "843d7a5b-44f7-59f9-911b-502592eda01b",
+          "application_id": "84863da9-1d13-574b-b6e2-0ec4a7129bae",
+          "old_status": "FILED",
+          "new_status": "ACKNOWLEDGED",
+          "changed_by": "director@pdn.ac.lk",
+          "reason": "NIPO acknowledgement recorded",
+          "changed_at": "2026-08-01T09:00:00Z"
+        },
+        {
+          "id": "49a43e41-c196-5662-8bd7-2e33f428027b",
+          "application_id": "84863da9-1d13-574b-b6e2-0ec4a7129bae",
+          "old_status": "ACKNOWLEDGED",
+          "new_status": "DEFECT_SHEET_1",
+          "changed_by": "director@pdn.ac.lk",
+          "reason": "Defect sheet #1 recorded",
+          "changed_at": "2026-10-01T09:00:00Z"
+        }
+      ],
+      "cb2a9280-831a-5b74-be2d-3e71aabf250b": [
+        {
+          "id": "9e1952a5-53e8-53a5-a93f-aa22843ff5e0",
+          "application_id": "cb2a9280-831a-5b74-be2d-3e71aabf250b",
+          "old_status": "DRAFT",
+          "new_status": "FILED",
+          "changed_by": "director@pdn.ac.lk",
+          "reason": "Application filed with NIPO",
+          "changed_at": "2026-05-01T09:00:00Z"
+        },
+        {
+          "id": "0ecc57d2-fdcb-5ff5-b405-794c29b1b1c6",
+          "application_id": "cb2a9280-831a-5b74-be2d-3e71aabf250b",
+          "old_status": "FILED",
+          "new_status": "ACKNOWLEDGED",
+          "changed_by": "director@pdn.ac.lk",
+          "reason": "NIPO acknowledgement recorded",
+          "changed_at": "2026-05-15T09:00:00Z"
+        },
+        {
+          "id": "e66b6a1d-d2bb-51c3-936f-ec0e4b2dd0b8",
+          "application_id": "cb2a9280-831a-5b74-be2d-3e71aabf250b",
+          "old_status": "ACKNOWLEDGED",
+          "new_status": "DEFECT_SHEET_1",
+          "changed_by": "director@pdn.ac.lk",
+          "reason": "Defect sheet #1 recorded",
+          "changed_at": "2026-08-01T09:00:00Z"
+        },
+        {
+          "id": "43f6065b-e317-59b7-aed4-4f25add94b68",
+          "application_id": "cb2a9280-831a-5b74-be2d-3e71aabf250b",
+          "old_status": "DEFECT_SHEET_1",
+          "new_status": "DEFECT_SHEET_2",
+          "changed_by": "director@pdn.ac.lk",
+          "reason": "Defect sheet #2 recorded",
+          "changed_at": "2026-09-01T09:00:00Z"
+        }
+      ],
+      "b32ba232-bf86-5e0b-b357-0877259ceeff": [
+        {
+          "id": "017f77ca-6ee3-55df-918b-177fd341562c",
+          "application_id": "b32ba232-bf86-5e0b-b357-0877259ceeff",
+          "old_status": "DRAFT",
+          "new_status": "FILED",
+          "changed_by": "director@pdn.ac.lk",
+          "reason": "Application filed with NIPO",
+          "changed_at": "2026-02-01T09:00:00Z"
+        },
+        {
+          "id": "7e36d4e0-9212-5fd7-8c83-f94439525555",
+          "application_id": "b32ba232-bf86-5e0b-b357-0877259ceeff",
+          "old_status": "FILED",
+          "new_status": "ACKNOWLEDGED",
+          "changed_by": "director@pdn.ac.lk",
+          "reason": "NIPO acknowledgement recorded",
+          "changed_at": "2026-02-15T09:00:00Z"
+        },
+        {
+          "id": "9d74caff-42c6-5388-a8c1-5109eea993b1",
+          "application_id": "b32ba232-bf86-5e0b-b357-0877259ceeff",
+          "old_status": "ACKNOWLEDGED",
+          "new_status": "DEFECT_SHEET_1",
+          "changed_by": "director@pdn.ac.lk",
+          "reason": "Defect sheet #1 recorded",
+          "changed_at": "2026-05-01T09:00:00Z"
+        },
+        {
+          "id": "d875f212-1dc0-583c-855d-b8edd3e4c501",
+          "application_id": "b32ba232-bf86-5e0b-b357-0877259ceeff",
+          "old_status": "DEFECT_SHEET_1",
+          "new_status": "DEFECT_SHEET_2",
+          "changed_by": "director@pdn.ac.lk",
+          "reason": "Defect sheet #2 recorded",
+          "changed_at": "2026-06-01T09:00:00Z"
+        },
+        {
+          "id": "65a1ba5c-d188-53da-961a-0d91bd95ed6e",
+          "application_id": "b32ba232-bf86-5e0b-b357-0877259ceeff",
+          "old_status": "DEFECT_SHEET_2",
+          "new_status": "DEFECT_SHEET_3",
+          "changed_by": "director@pdn.ac.lk",
+          "reason": "Defect sheet #3 recorded",
+          "changed_at": "2026-07-01T09:00:00Z"
+        }
+      ],
+      "41249d9f-90c7-5424-bfc9-90a1eb93a94d": [
+        {
+          "id": "e6273d53-edba-565b-a682-b1ebf81c0c3b",
+          "application_id": "41249d9f-90c7-5424-bfc9-90a1eb93a94d",
+          "old_status": "DRAFT",
+          "new_status": "FILED",
+          "changed_by": "director@pdn.ac.lk",
+          "reason": "Application filed with NIPO",
+          "changed_at": "2026-03-01T09:00:00Z"
+        },
+        {
+          "id": "d087f286-c44c-5152-9f0a-ea2e9cbf440b",
+          "application_id": "41249d9f-90c7-5424-bfc9-90a1eb93a94d",
+          "old_status": "FILED",
+          "new_status": "ACKNOWLEDGED",
+          "changed_by": "director@pdn.ac.lk",
+          "reason": "NIPO acknowledgement recorded",
+          "changed_at": "2026-03-15T09:00:00Z"
+        },
+        {
+          "id": "6199b3f7-bb73-5930-90eb-ddacde69cfac",
+          "application_id": "41249d9f-90c7-5424-bfc9-90a1eb93a94d",
+          "old_status": "ACKNOWLEDGED",
+          "new_status": "EXAMINATION",
+          "changed_by": "director@pdn.ac.lk",
+          "reason": "Entered substantive examination",
+          "changed_at": "2026-08-01T09:00:00Z"
+        },
+        {
+          "id": "b4cbb8f7-2d61-581e-9922-8d889f5a17fd",
+          "application_id": "41249d9f-90c7-5424-bfc9-90a1eb93a94d",
+          "old_status": "EXAMINATION",
+          "new_status": "REJECTED",
+          "changed_by": "director@pdn.ac.lk",
+          "reason": "Application rejected after examination",
+          "changed_at": "2026-10-15T09:00:00Z"
+        }
+      ],
+      "b83521b4-af7f-5b13-8e7c-5a6d83f27412": [
+        {
+          "id": "14d3ca97-ebe5-5253-8a52-e814d38218f6",
+          "application_id": "b83521b4-af7f-5b13-8e7c-5a6d83f27412",
+          "old_status": "DRAFT",
+          "new_status": "FILED",
+          "changed_by": "director@pdn.ac.lk",
+          "reason": "Application filed with NIPO",
+          "changed_at": "2025-11-01T09:00:00Z"
+        },
+        {
+          "id": "c155ad6f-0a5e-5c34-af18-d88826a61d17",
+          "application_id": "b83521b4-af7f-5b13-8e7c-5a6d83f27412",
+          "old_status": "FILED",
+          "new_status": "ACKNOWLEDGED",
+          "changed_by": "director@pdn.ac.lk",
+          "reason": "NIPO acknowledgement recorded",
+          "changed_at": "2025-11-15T09:00:00Z"
+        },
+        {
+          "id": "d7d8ca51-7fd1-58cf-9adf-03b279e198d5",
+          "application_id": "b83521b4-af7f-5b13-8e7c-5a6d83f27412",
+          "old_status": "ACKNOWLEDGED",
+          "new_status": "EXAMINATION",
+          "changed_by": "director@pdn.ac.lk",
+          "reason": "Entered substantive examination",
+          "changed_at": "2026-03-01T09:00:00Z"
+        },
+        {
+          "id": "67a8b511-ad93-5461-9b44-cebde3847569",
+          "application_id": "b83521b4-af7f-5b13-8e7c-5a6d83f27412",
+          "old_status": "EXAMINATION",
+          "new_status": "GRANTED",
+          "changed_by": "director@pdn.ac.lk",
+          "reason": "Patent granted (LK/P/2026/0012)",
+          "changed_at": "2026-06-01T09:00:00Z"
+        },
+        {
+          "id": "8a889297-fc11-5022-b40b-81d06802cdd1",
+          "application_id": "b83521b4-af7f-5b13-8e7c-5a6d83f27412",
+          "old_status": "GRANTED",
+          "new_status": "MAINTENANCE",
+          "changed_by": "director@pdn.ac.lk",
+          "reason": "Maintenance fees docketed",
+          "changed_at": "2026-09-01T09:00:00Z"
+        }
+      ],
+      "228f848b-8517-5ff5-a86b-2d0be4a0b1bb": [
+        {
+          "id": "cb5ffbe3-cd38-5827-a57f-0fe947c01502",
+          "application_id": "228f848b-8517-5ff5-a86b-2d0be4a0b1bb",
+          "old_status": "DRAFT",
+          "new_status": "FILED",
+          "changed_by": "md@pdn.ac.lk",
+          "reason": "Application filed with NIPO",
+          "changed_at": "2024-11-01T09:00:00Z"
+        },
+        {
+          "id": "3103213f-5195-5dcd-bbb8-b000eb1abe98",
+          "application_id": "228f848b-8517-5ff5-a86b-2d0be4a0b1bb",
+          "old_status": "FILED",
+          "new_status": "ACKNOWLEDGED",
+          "changed_by": "md@pdn.ac.lk",
+          "reason": "NIPO acknowledgement recorded",
+          "changed_at": "2024-11-15T09:00:00Z"
+        },
+        {
+          "id": "e99583a8-b78d-599d-a69f-682aaa97da6f",
+          "application_id": "228f848b-8517-5ff5-a86b-2d0be4a0b1bb",
+          "old_status": "ACKNOWLEDGED",
+          "new_status": "EXAMINATION",
+          "changed_by": "md@pdn.ac.lk",
+          "reason": "Entered substantive examination",
+          "changed_at": "2025-03-01T09:00:00Z"
+        },
+        {
+          "id": "c4bd5a13-8815-5ad0-8e22-ef68eafc258e",
+          "application_id": "228f848b-8517-5ff5-a86b-2d0be4a0b1bb",
+          "old_status": "EXAMINATION",
+          "new_status": "GRANTED",
+          "changed_by": "md@pdn.ac.lk",
+          "reason": "Patent granted (LK/P/2025/0013)",
+          "changed_at": "2025-06-01T09:00:00Z"
         }
       ]
     }
   },
   "prosecution": {
-    "actions": {},
-    "responses": {}
+    "actions": {
+      "388af809-2113-5c3c-ae2f-ddbe682ac22c": {
+        "id": "388af809-2113-5c3c-ae2f-ddbe682ac22c",
+        "application_id": "8968c680-c9ae-5422-9353-33fa782c0234",
+        "kind": "OBJECTION",
+        "body": "Novelty objection against claims 1-3, citing D1 (LK/P/2020/0117). The applicant is invited to amend the claims or submit arguments.",
+        "received_at": "2026-10-11T09:00:00Z"
+      },
+      "704a16b1-aeb9-52dd-8aa6-5068a40c7484": {
+        "id": "704a16b1-aeb9-52dd-8aa6-5068a40c7484",
+        "application_id": "b32ba232-bf86-5e0b-b357-0877259ceeff",
+        "kind": "OBJECTION",
+        "body": "Clarity objection: the thermal runaway threshold in claim 4 is not supported by the description.",
+        "received_at": "2026-08-01T09:00:00Z"
+      },
+      "5af2b9c8-4399-5953-b5a4-74ac301910a7": {
+        "id": "5af2b9c8-4399-5953-b5a4-74ac301910a7",
+        "application_id": "41249d9f-90c7-5424-bfc9-90a1eb93a94d",
+        "kind": "REJECTION",
+        "body": "Application rejected for lack of inventive step over D2 and D3.",
+        "received_at": "2026-09-20T09:00:00Z"
+      },
+      "0a80c7de-b698-500c-bb24-ff7a60e2dce3": {
+        "id": "0a80c7de-b698-500c-bb24-ff7a60e2dce3",
+        "application_id": "b83521b4-af7f-5b13-8e7c-5a6d83f27412",
+        "kind": "ALLOWANCE",
+        "body": "Application allowed. Proceed to grant formalities.",
+        "received_at": "2026-05-01T09:00:00Z"
+      }
+    },
+    "responses": {
+      "2ca66eff-0e27-5980-8cef-93feebc6b154": {
+        "id": "2ca66eff-0e27-5980-8cef-93feebc6b154",
+        "application_id": "b32ba232-bf86-5e0b-b357-0877259ceeff",
+        "office_action_id": "704a16b1-aeb9-52dd-8aa6-5068a40c7484",
+        "body": "Claims 1-4 amended; description amended to support the thermal runaway threshold; supporting test data filed.",
+        "filed_at": "2026-09-01T09:00:00Z"
+      }
+    }
   },
   "notification": {
     "sent": [
@@ -163,6 +711,110 @@
         "body": "Inventor user-a@pdn.ac.lk requests the granted patent document for 59867f8c-7132-4e4b-8086-5738553875fa. Please upload it.",
         "kind": "document_request",
         "sent_at": "2026-09-09T08:56:40.869166Z"
+      },
+      {
+        "id": "e48d19a5-e0f3-593e-bd67-9f018916511b",
+        "recipient_email": "user-b@pdn.ac.lk",
+        "subject": "Patent FILED",
+        "body": "Your patent application Smart Grid Load Balancer (LK/P/2026/0004) has been filed with NIPO.",
+        "kind": "filing",
+        "sent_at": "2026-10-21T09:00:00Z"
+      },
+      {
+        "id": "f6359850-11f3-5a11-a087-7d012b054afc",
+        "recipient_email": "md@pdn.ac.lk",
+        "subject": "NIPO Follow-up Required: Smart Grid Load Balancer",
+        "body": "Patent Smart Grid Load Balancer (LK/P/2026/0004) was filed on 2026-10-21 but has not yet been acknowledged by NIPO. Please contact NIPO for follow-up.",
+        "kind": "nipo_follow_up",
+        "sent_at": "2026-10-27T09:00:00Z"
+      },
+      {
+        "id": "a8daf55c-d931-5345-8bfc-b59cba935cfb",
+        "recipient_email": "director@pdn.ac.lk",
+        "subject": "NIPO Follow-up Required: Smart Grid Load Balancer",
+        "body": "Patent Smart Grid Load Balancer (LK/P/2026/0004) was filed on 2026-10-21 but has not yet been acknowledged by NIPO. Please contact NIPO for follow-up.",
+        "kind": "nipo_follow_up",
+        "sent_at": "2026-10-27T09:00:00Z"
+      },
+      {
+        "id": "cd2c991d-e9e7-5fc2-ae43-e53e4c2cb580",
+        "recipient_email": "user-a@pdn.ac.lk",
+        "subject": "Patent PUBLISHED",
+        "body": "The patent application Low-Cost Water Purifier (LK/P/2026/0005) is now published.",
+        "kind": "status_change",
+        "sent_at": "2026-09-01T09:00:00Z"
+      },
+      {
+        "id": "2b6d5bfc-3fa8-5fd4-8802-9e785427e599",
+        "recipient_email": "user-b@pdn.ac.lk",
+        "subject": "Acknowledged",
+        "body": "NIPO has acknowledged receipt of your patent application Banana Fibre Composite (LK/P/2026/0006).",
+        "kind": "filing",
+        "sent_at": "2026-09-25T09:00:00Z"
+      },
+      {
+        "id": "a507bf36-6191-5aa3-bead-e294b6c7dfa0",
+        "recipient_email": "user-a@pdn.ac.lk",
+        "subject": "Patent EXAMINATION",
+        "body": "The patent application Rice Husk Biochar Reactor (LK/P/2026/0007) is now: EXAMINATION. No action needed.",
+        "kind": "status_change",
+        "sent_at": "2026-10-11T09:00:00Z"
+      },
+      {
+        "id": "eb7f3043-643c-55f7-9204-605d3744161e",
+        "recipient_email": "user-c@pdn.ac.lk",
+        "subject": "Defect Sheet Received",
+        "body": "Defect sheet #1 has been received for your patent application IoT Soil Moisture Sensor (LK/P/2026/0008): Abstract exceeds 150 words; formal drawings are required.",
+        "kind": "filing",
+        "sent_at": "2026-10-01T09:00:00Z"
+      },
+      {
+        "id": "41d95586-e23b-5122-a60e-3b19125ab52e",
+        "recipient_email": "user-a@pdn.ac.lk",
+        "subject": "Defect Sheet Received",
+        "body": "Defect sheet #1 has been received for your patent application Wearable ECG Patch (LK/P/2026/0009): Claims lack clarity under Section 90.",
+        "kind": "filing",
+        "sent_at": "2026-08-01T09:00:00Z"
+      },
+      {
+        "id": "089d3dd6-79b5-5d60-8fc2-bcc4f5e01fec",
+        "recipient_email": "user-a@pdn.ac.lk",
+        "subject": "Defect Sheet Received",
+        "body": "Defect sheet #2 has been received for your patent application Wearable ECG Patch (LK/P/2026/0009): Drawings are missing reference numerals.",
+        "kind": "filing",
+        "sent_at": "2026-09-01T09:00:00Z"
+      },
+      {
+        "id": "4f1b95b7-30a6-5828-9366-b7080c70f0c5",
+        "recipient_email": "user-b@pdn.ac.lk",
+        "subject": "Defect Sheet Received",
+        "body": "Defect sheet #3 has been received for your patent application Battery Thermal Management (LK/P/2026/0010): claim 3 remains unsupported.",
+        "kind": "filing",
+        "sent_at": "2026-07-01T09:00:00Z"
+      },
+      {
+        "id": "01b547c4-d182-5484-8240-728b99cd7e23",
+        "recipient_email": "user-c@pdn.ac.lk",
+        "subject": "Rejected",
+        "body": "Your patent application Automated Tea Plucker (LK/P/2026/0011) has been rejected.",
+        "kind": "status_change",
+        "sent_at": "2026-10-15T09:00:00Z"
+      },
+      {
+        "id": "7aab94e2-a1c7-5b81-9cbd-adbad687c4db",
+        "recipient_email": "user-b@pdn.ac.lk",
+        "subject": "Patent MAINTENANCE",
+        "body": "The patent Hybrid Solar Dryer (LK/P/2026/0012) is now in maintenance. Watch for fee deadlines.",
+        "kind": "status_change",
+        "sent_at": "2026-09-01T09:00:00Z"
+      },
+      {
+        "id": "a98946f5-a2be-51ef-9e46-29a8a4ff27d1",
+        "recipient_email": "user-a@pdn.ac.lk",
+        "subject": "Patent GRANTED \u2014 download ready",
+        "body": "Good news \u2014 patent Coconut Shell Activated Carbon (LK/P/2025/0013) is now GRANTED. You can download the patent document from your BLITTO portal.",
+        "kind": "status_change",
+        "sent_at": "2025-06-01T09:00:00Z"
       }
     ]
   },
@@ -183,12 +835,328 @@
         "action": "grant_without_document",
         "timestamp": "2026-09-09T08:56:40.869191Z",
         "ip_address": null
+      },
+      "f6c856de-32be-58f9-9316-07b0c4e5eaa8": {
+        "id": "f6c856de-32be-58f9-9316-07b0c4e5eaa8",
+        "user_id": "director",
+        "application_id": "ec45a4fd-e329-51f6-b706-ce4edf9eaf0f",
+        "action": "filing:mark_filed",
+        "timestamp": "2026-10-21T09:00:00Z",
+        "ip_address": null
+      },
+      "646ea764-13b6-5608-8154-1cd9e8a9d959": {
+        "id": "646ea764-13b6-5608-8154-1cd9e8a9d959",
+        "user_id": "director",
+        "application_id": "a20404a2-eac5-57d6-ad9a-6712c65651b5",
+        "action": "filing:mark_filed",
+        "timestamp": "2026-06-01T09:00:00Z",
+        "ip_address": null
+      },
+      "30742586-4e24-543a-8f1c-0ad2600066f7": {
+        "id": "30742586-4e24-543a-8f1c-0ad2600066f7",
+        "user_id": "director",
+        "application_id": "377fcf7d-03d8-5102-bbde-0595af178fe4",
+        "action": "filing:acknowledge_nipo",
+        "timestamp": "2026-09-25T09:00:00Z",
+        "ip_address": null
+      },
+      "306acea8-7653-5c5b-aad0-804128c031bc": {
+        "id": "306acea8-7653-5c5b-aad0-804128c031bc",
+        "user_id": "director",
+        "application_id": "8968c680-c9ae-5422-9353-33fa782c0234",
+        "action": "receive_office_action:OBJECTION",
+        "timestamp": "2026-10-11T09:00:00Z",
+        "ip_address": null
+      },
+      "5a7dc45c-99ae-5578-beed-85cc4702eeff": {
+        "id": "5a7dc45c-99ae-5578-beed-85cc4702eeff",
+        "user_id": "director",
+        "application_id": "84863da9-1d13-574b-b6e2-0ec4a7129bae",
+        "action": "filing:defect_sheet",
+        "timestamp": "2026-10-01T09:00:00Z",
+        "ip_address": null
+      },
+      "a4eabdaa-549f-5286-99b7-247a2c28a08d": {
+        "id": "a4eabdaa-549f-5286-99b7-247a2c28a08d",
+        "user_id": "director",
+        "application_id": "cb2a9280-831a-5b74-be2d-3e71aabf250b",
+        "action": "filing:defect_sheet",
+        "timestamp": "2026-09-01T09:00:00Z",
+        "ip_address": null
+      },
+      "4ac3b1e5-c3ae-5639-8047-7d84495d2771": {
+        "id": "4ac3b1e5-c3ae-5639-8047-7d84495d2771",
+        "user_id": "director",
+        "application_id": "b32ba232-bf86-5e0b-b357-0877259ceeff",
+        "action": "filing:defect_sheet",
+        "timestamp": "2026-07-01T09:00:00Z",
+        "ip_address": null
+      },
+      "ece82f77-4bfc-571e-a1e5-1fd5755a4533": {
+        "id": "ece82f77-4bfc-571e-a1e5-1fd5755a4533",
+        "user_id": "director",
+        "application_id": "b32ba232-bf86-5e0b-b357-0877259ceeff",
+        "action": "receive_office_action:OBJECTION",
+        "timestamp": "2026-08-01T09:00:00Z",
+        "ip_address": null
+      },
+      "80cfc138-9d53-5c64-8fef-60eaa661407b": {
+        "id": "80cfc138-9d53-5c64-8fef-60eaa661407b",
+        "user_id": "md",
+        "application_id": "41249d9f-90c7-5424-bfc9-90a1eb93a94d",
+        "action": "filing:rejected",
+        "timestamp": "2026-10-15T09:00:00Z",
+        "ip_address": null
+      },
+      "270c6e06-1e63-5792-aaae-3c3cb44d41b3": {
+        "id": "270c6e06-1e63-5792-aaae-3c3cb44d41b3",
+        "user_id": "md",
+        "application_id": "b83521b4-af7f-5b13-8e7c-5a6d83f27412",
+        "action": "filing:granted",
+        "timestamp": "2026-06-01T09:00:00Z",
+        "ip_address": null
+      },
+      "03f88e87-2203-527f-a9ef-359a2e16bcf2": {
+        "id": "03f88e87-2203-527f-a9ef-359a2e16bcf2",
+        "user_id": "md",
+        "application_id": "b83521b4-af7f-5b13-8e7c-5a6d83f27412",
+        "action": "store_document",
+        "timestamp": "2026-06-01T09:00:00Z",
+        "ip_address": null
+      },
+      "7401a82d-0a75-5c48-851f-8a394e5ac629": {
+        "id": "7401a82d-0a75-5c48-851f-8a394e5ac629",
+        "user_id": "md",
+        "application_id": "228f848b-8517-5ff5-a86b-2d0be4a0b1bb",
+        "action": "filing:granted",
+        "timestamp": "2025-06-01T09:00:00Z",
+        "ip_address": null
+      },
+      "480b1574-91cb-5db5-b21f-5fd0738c1b2e": {
+        "id": "480b1574-91cb-5db5-b21f-5fd0738c1b2e",
+        "user_id": "md",
+        "application_id": "228f848b-8517-5ff5-a86b-2d0be4a0b1bb",
+        "action": "store_document",
+        "timestamp": "2025-06-01T09:00:00Z",
+        "ip_address": null
       }
     }
   },
   "filing_workflow": {
-    "records": {},
-    "defect_sheets": {}
+    "records": {
+      "082e301d-8f05-5e5e-a72f-734af8d5de71": {
+        "id": "082e301d-8f05-5e5e-a72f-734af8d5de71",
+        "application_id": "fde3f592-6685-4050-9ba9-37934442f10e",
+        "filed_date": "2026-05-01T09:00:00Z",
+        "filed_by": "director@pdn.ac.lk",
+        "nipo_acknowledged_at": "2026-05-15T09:00:00Z",
+        "nipo_acknowledged_by": "director@pdn.ac.lk",
+        "defect_sheet_count": 0,
+        "granted_at": "2026-09-09T09:00:00Z",
+        "granted_by": "md@pdn.ac.lk",
+        "patent_number": "LK/P/2026/0002",
+        "rejected_at": null,
+        "rejected_by": null
+      },
+      "b5f25d1c-d386-58a1-9ac0-bdd8c2a179c8": {
+        "id": "b5f25d1c-d386-58a1-9ac0-bdd8c2a179c8",
+        "application_id": "59867f8c-7132-4e4b-8086-5738553875fa",
+        "filed_date": "2026-03-01T09:00:00Z",
+        "filed_by": "director@pdn.ac.lk",
+        "nipo_acknowledged_at": "2026-03-20T09:00:00Z",
+        "nipo_acknowledged_by": "director@pdn.ac.lk",
+        "defect_sheet_count": 0,
+        "granted_at": "2026-09-09T09:00:00Z",
+        "granted_by": "md@pdn.ac.lk",
+        "patent_number": "LK/P/2026/0003",
+        "rejected_at": null,
+        "rejected_by": null
+      },
+      "0b248455-5c3d-5511-bab8-c578ad70e1d2": {
+        "id": "0b248455-5c3d-5511-bab8-c578ad70e1d2",
+        "application_id": "ec45a4fd-e329-51f6-b706-ce4edf9eaf0f",
+        "filed_date": "2026-10-21T09:00:00Z",
+        "filed_by": "director@pdn.ac.lk",
+        "nipo_acknowledged_at": null,
+        "nipo_acknowledged_by": null,
+        "defect_sheet_count": 0,
+        "granted_at": null,
+        "granted_by": null,
+        "patent_number": null,
+        "rejected_at": null,
+        "rejected_by": null
+      },
+      "52b1665e-4687-51a6-811f-0142cf182428": {
+        "id": "52b1665e-4687-51a6-811f-0142cf182428",
+        "application_id": "a20404a2-eac5-57d6-ad9a-6712c65651b5",
+        "filed_date": "2026-06-01T09:00:00Z",
+        "filed_by": "director@pdn.ac.lk",
+        "nipo_acknowledged_at": "2026-06-20T09:00:00Z",
+        "nipo_acknowledged_by": "director@pdn.ac.lk",
+        "defect_sheet_count": 0,
+        "granted_at": null,
+        "granted_by": null,
+        "patent_number": null,
+        "rejected_at": null,
+        "rejected_by": null
+      },
+      "55ecc683-2d90-5b80-8d40-01b81c683780": {
+        "id": "55ecc683-2d90-5b80-8d40-01b81c683780",
+        "application_id": "377fcf7d-03d8-5102-bbde-0595af178fe4",
+        "filed_date": "2026-09-15T09:00:00Z",
+        "filed_by": "director@pdn.ac.lk",
+        "nipo_acknowledged_at": "2026-09-25T09:00:00Z",
+        "nipo_acknowledged_by": "director@pdn.ac.lk",
+        "defect_sheet_count": 0,
+        "granted_at": null,
+        "granted_by": null,
+        "patent_number": null,
+        "rejected_at": null,
+        "rejected_by": null
+      },
+      "317619d8-29dd-5f26-a731-cbb0368bcf24": {
+        "id": "317619d8-29dd-5f26-a731-cbb0368bcf24",
+        "application_id": "8968c680-c9ae-5422-9353-33fa782c0234",
+        "filed_date": "2026-04-10T09:00:00Z",
+        "filed_by": "director@pdn.ac.lk",
+        "nipo_acknowledged_at": "2026-04-25T09:00:00Z",
+        "nipo_acknowledged_by": "director@pdn.ac.lk",
+        "defect_sheet_count": 0,
+        "granted_at": null,
+        "granted_by": null,
+        "patent_number": null,
+        "rejected_at": null,
+        "rejected_by": null
+      },
+      "94aa6ae9-77d1-589c-b48d-876bdf969d77": {
+        "id": "94aa6ae9-77d1-589c-b48d-876bdf969d77",
+        "application_id": "84863da9-1d13-574b-b6e2-0ec4a7129bae",
+        "filed_date": "2026-07-20T09:00:00Z",
+        "filed_by": "director@pdn.ac.lk",
+        "nipo_acknowledged_at": "2026-08-01T09:00:00Z",
+        "nipo_acknowledged_by": "director@pdn.ac.lk",
+        "defect_sheet_count": 1,
+        "granted_at": null,
+        "granted_by": null,
+        "patent_number": null,
+        "rejected_at": null,
+        "rejected_by": null
+      },
+      "6fcbc9f8-82b4-5a3e-8c72-ad935544e3ac": {
+        "id": "6fcbc9f8-82b4-5a3e-8c72-ad935544e3ac",
+        "application_id": "cb2a9280-831a-5b74-be2d-3e71aabf250b",
+        "filed_date": "2026-05-01T09:00:00Z",
+        "filed_by": "director@pdn.ac.lk",
+        "nipo_acknowledged_at": "2026-05-15T09:00:00Z",
+        "nipo_acknowledged_by": "director@pdn.ac.lk",
+        "defect_sheet_count": 2,
+        "granted_at": null,
+        "granted_by": null,
+        "patent_number": null,
+        "rejected_at": null,
+        "rejected_by": null
+      },
+      "12e68123-fdfe-5730-be14-2941116a7d92": {
+        "id": "12e68123-fdfe-5730-be14-2941116a7d92",
+        "application_id": "b32ba232-bf86-5e0b-b357-0877259ceeff",
+        "filed_date": "2026-02-01T09:00:00Z",
+        "filed_by": "director@pdn.ac.lk",
+        "nipo_acknowledged_at": "2026-02-15T09:00:00Z",
+        "nipo_acknowledged_by": "director@pdn.ac.lk",
+        "defect_sheet_count": 3,
+        "granted_at": null,
+        "granted_by": null,
+        "patent_number": null,
+        "rejected_at": null,
+        "rejected_by": null
+      },
+      "44fe8631-5e80-5937-9d66-ad70ca8b4993": {
+        "id": "44fe8631-5e80-5937-9d66-ad70ca8b4993",
+        "application_id": "41249d9f-90c7-5424-bfc9-90a1eb93a94d",
+        "filed_date": "2026-03-01T09:00:00Z",
+        "filed_by": "director@pdn.ac.lk",
+        "nipo_acknowledged_at": "2026-03-15T09:00:00Z",
+        "nipo_acknowledged_by": "director@pdn.ac.lk",
+        "defect_sheet_count": 0,
+        "granted_at": null,
+        "granted_by": null,
+        "patent_number": null,
+        "rejected_at": "2026-10-15T09:00:00Z",
+        "rejected_by": "md@pdn.ac.lk"
+      },
+      "209f1f39-3aed-5aeb-abf8-daf94d0bdbba": {
+        "id": "209f1f39-3aed-5aeb-abf8-daf94d0bdbba",
+        "application_id": "b83521b4-af7f-5b13-8e7c-5a6d83f27412",
+        "filed_date": "2025-11-01T09:00:00Z",
+        "filed_by": "director@pdn.ac.lk",
+        "nipo_acknowledged_at": "2025-11-15T09:00:00Z",
+        "nipo_acknowledged_by": "director@pdn.ac.lk",
+        "defect_sheet_count": 0,
+        "granted_at": "2026-06-01T09:00:00Z",
+        "granted_by": "md@pdn.ac.lk",
+        "patent_number": "LK/P/2026/0012",
+        "rejected_at": null,
+        "rejected_by": null
+      },
+      "fe0b0573-7293-509d-ac6f-ba04eae273c9": {
+        "id": "fe0b0573-7293-509d-ac6f-ba04eae273c9",
+        "application_id": "228f848b-8517-5ff5-a86b-2d0be4a0b1bb",
+        "filed_date": "2024-11-01T09:00:00Z",
+        "filed_by": "director@pdn.ac.lk",
+        "nipo_acknowledged_at": "2024-11-15T09:00:00Z",
+        "nipo_acknowledged_by": "director@pdn.ac.lk",
+        "defect_sheet_count": 0,
+        "granted_at": "2025-06-01T09:00:00Z",
+        "granted_by": "md@pdn.ac.lk",
+        "patent_number": "LK/P/2025/0013",
+        "rejected_at": null,
+        "rejected_by": null
+      }
+    },
+    "defect_sheets": {
+      "fd46b846-6ba8-5be4-87b7-c2e633434989": {
+        "id": "fd46b846-6ba8-5be4-87b7-c2e633434989",
+        "application_id": "84863da9-1d13-574b-b6e2-0ec4a7129bae",
+        "sheet_number": 1,
+        "description": "Abstract exceeds 150 words; formal drawings are required.",
+        "created_at": "2026-10-01T09:00:00Z"
+      },
+      "ec988d91-a1e4-5600-8bc7-ac26d57798c2": {
+        "id": "ec988d91-a1e4-5600-8bc7-ac26d57798c2",
+        "application_id": "cb2a9280-831a-5b74-be2d-3e71aabf250b",
+        "sheet_number": 1,
+        "description": "Claims lack clarity under Section 90; independent claim 1 is too broad.",
+        "created_at": "2026-08-01T09:00:00Z"
+      },
+      "8f7e2be1-1572-5856-a7ed-cbabd1f262b8": {
+        "id": "8f7e2be1-1572-5856-a7ed-cbabd1f262b8",
+        "application_id": "cb2a9280-831a-5b74-be2d-3e71aabf250b",
+        "sheet_number": 2,
+        "description": "Drawings are missing reference numerals for the electrode array.",
+        "created_at": "2026-09-01T09:00:00Z"
+      },
+      "3c78d318-f8d4-52f3-be6a-8e0bc59cc85c": {
+        "id": "3c78d318-f8d4-52f3-be6a-8e0bc59cc85c",
+        "application_id": "b32ba232-bf86-5e0b-b357-0877259ceeff",
+        "sheet_number": 1,
+        "description": "Title is inconsistent with the claims; amend the title page.",
+        "created_at": "2026-05-01T09:00:00Z"
+      },
+      "ddd9706b-e13e-54d5-87cf-334fccb8bedd": {
+        "id": "ddd9706b-e13e-54d5-87cf-334fccb8bedd",
+        "application_id": "b32ba232-bf86-5e0b-b357-0877259ceeff",
+        "sheet_number": 2,
+        "description": "Abstract needs amendment; the technical effect is not stated.",
+        "created_at": "2026-06-01T09:00:00Z"
+      },
+      "0cb446dd-f0d9-5d1c-9cd5-ac99b5ff01ed": {
+        "id": "0cb446dd-f0d9-5d1c-9cd5-ac99b5ff01ed",
+        "application_id": "b32ba232-bf86-5e0b-b357-0877259ceeff",
+        "sheet_number": 3,
+        "description": "Response to defect sheet #2 is still incomplete; claim 3 remains unsupported.",
+        "created_at": "2026-07-01T09:00:00Z"
+      }
+    }
   },
   "docketing": {
     "deadlines": {
@@ -207,6 +1175,118 @@
         "due_date": "2029-09-08T08:56:40.868979Z",
         "status": "OPEN",
         "created_at": "2026-09-09T08:56:40.869015Z"
+      },
+      "30bb874e-d089-5ea3-a0e7-81e35748421b": {
+        "id": "30bb874e-d089-5ea3-a0e7-81e35748421b",
+        "application_id": "ec45a4fd-e329-51f6-b706-ce4edf9eaf0f",
+        "type": "FILING",
+        "due_date": "2026-10-31T09:00:00Z",
+        "status": "MET",
+        "created_at": "2026-10-21T09:00:00Z"
+      },
+      "135bd6b7-0f9f-55e6-94c4-3fed81eab0b0": {
+        "id": "135bd6b7-0f9f-55e6-94c4-3fed81eab0b0",
+        "application_id": "a20404a2-eac5-57d6-ad9a-6712c65651b5",
+        "type": "FILING",
+        "due_date": "2026-07-01T09:00:00Z",
+        "status": "MET",
+        "created_at": "2026-06-01T09:00:00Z"
+      },
+      "1e368710-1e8f-5da3-bd78-3298f75d312f": {
+        "id": "1e368710-1e8f-5da3-bd78-3298f75d312f",
+        "application_id": "377fcf7d-03d8-5102-bbde-0595af178fe4",
+        "type": "FILING",
+        "due_date": "2026-10-15T09:00:00Z",
+        "status": "MET",
+        "created_at": "2026-09-15T09:00:00Z"
+      },
+      "aeab74bc-87a5-50e1-bbed-02ac99c82cad": {
+        "id": "aeab74bc-87a5-50e1-bbed-02ac99c82cad",
+        "application_id": "8968c680-c9ae-5422-9353-33fa782c0234",
+        "type": "FILING",
+        "due_date": "2026-05-10T09:00:00Z",
+        "status": "MET",
+        "created_at": "2026-04-10T09:00:00Z"
+      },
+      "f7aa5fd7-93ba-5169-a0cc-26eb040ee4ad": {
+        "id": "f7aa5fd7-93ba-5169-a0cc-26eb040ee4ad",
+        "application_id": "8968c680-c9ae-5422-9353-33fa782c0234",
+        "type": "RESPONSE",
+        "due_date": "2027-01-09T09:00:00Z",
+        "status": "OPEN",
+        "created_at": "2026-10-11T09:00:00Z"
+      },
+      "55cfe59f-287a-529a-8916-75fe984175e5": {
+        "id": "55cfe59f-287a-529a-8916-75fe984175e5",
+        "application_id": "84863da9-1d13-574b-b6e2-0ec4a7129bae",
+        "type": "FILING",
+        "due_date": "2026-08-20T09:00:00Z",
+        "status": "MET",
+        "created_at": "2026-07-20T09:00:00Z"
+      },
+      "1db17629-c0cc-507e-a0ac-a0ded6da542c": {
+        "id": "1db17629-c0cc-507e-a0ac-a0ded6da542c",
+        "application_id": "84863da9-1d13-574b-b6e2-0ec4a7129bae",
+        "type": "RESPONSE",
+        "due_date": "2026-12-30T09:00:00Z",
+        "status": "OPEN",
+        "created_at": "2026-10-01T09:00:00Z"
+      },
+      "b86ce917-24bd-566d-a04b-198cd7bf9d24": {
+        "id": "b86ce917-24bd-566d-a04b-198cd7bf9d24",
+        "application_id": "cb2a9280-831a-5b74-be2d-3e71aabf250b",
+        "type": "FILING",
+        "due_date": "2026-06-01T09:00:00Z",
+        "status": "MET",
+        "created_at": "2026-05-01T09:00:00Z"
+      },
+      "45caa886-c0d2-574b-9322-70b32be7836f": {
+        "id": "45caa886-c0d2-574b-9322-70b32be7836f",
+        "application_id": "cb2a9280-831a-5b74-be2d-3e71aabf250b",
+        "type": "RESPONSE",
+        "due_date": "2026-10-20T09:00:00Z",
+        "status": "MISSED",
+        "created_at": "2026-09-01T09:00:00Z"
+      },
+      "a96df88a-409b-556b-8a71-e3c8b20c6854": {
+        "id": "a96df88a-409b-556b-8a71-e3c8b20c6854",
+        "application_id": "b32ba232-bf86-5e0b-b357-0877259ceeff",
+        "type": "FILING",
+        "due_date": "2026-03-01T09:00:00Z",
+        "status": "MET",
+        "created_at": "2026-02-01T09:00:00Z"
+      },
+      "74ca49ed-8d60-5e19-9af0-d4379b45112c": {
+        "id": "74ca49ed-8d60-5e19-9af0-d4379b45112c",
+        "application_id": "b32ba232-bf86-5e0b-b357-0877259ceeff",
+        "type": "RESPONSE",
+        "due_date": "2026-10-30T09:00:00Z",
+        "status": "MET",
+        "created_at": "2026-08-01T09:00:00Z"
+      },
+      "d80e981b-9489-5a05-8ce0-0daaafdb3ca9": {
+        "id": "d80e981b-9489-5a05-8ce0-0daaafdb3ca9",
+        "application_id": "41249d9f-90c7-5424-bfc9-90a1eb93a94d",
+        "type": "FILING",
+        "due_date": "2026-04-01T09:00:00Z",
+        "status": "MET",
+        "created_at": "2026-03-01T09:00:00Z"
+      },
+      "9b0b5173-092c-598f-9e84-e7c31128ccc9": {
+        "id": "9b0b5173-092c-598f-9e84-e7c31128ccc9",
+        "application_id": "b83521b4-af7f-5b13-8e7c-5a6d83f27412",
+        "type": "MAINTENANCE_FEE",
+        "due_date": "2027-06-01T09:00:00Z",
+        "status": "OPEN",
+        "created_at": "2026-09-01T09:00:00Z"
+      },
+      "1e79694c-4261-5689-9c4f-d4875d2f5f92": {
+        "id": "1e79694c-4261-5689-9c4f-d4875d2f5f92",
+        "application_id": "228f848b-8517-5ff5-a86b-2d0be4a0b1bb",
+        "type": "MAINTENANCE_FEE",
+        "due_date": "2026-09-01T09:00:00Z",
+        "status": "MISSED",
+        "created_at": "2025-06-01T09:00:00Z"
       }
     }
   },
@@ -229,11 +1309,91 @@
         "content_ref": "mem:df3765e1-00dc-41a3-8498-aa49d6ba4d46",
         "uploaded_by": "md@pdn.ac.lk",
         "uploaded_at": "2026-09-09T08:56:40.868977Z"
+      },
+      "07adf689-5900-51d7-9c88-b279b07b4fa1": {
+        "id": "07adf689-5900-51d7-9c88-b279b07b4fa1",
+        "application_id": "ec45a4fd-e329-51f6-b706-ce4edf9eaf0f",
+        "filename": "filed-spec.pdf",
+        "file_size": 57,
+        "content_ref": "mem:3985c722-ebe9-5b13-af7f-dc805637ef28",
+        "uploaded_by": "director@pdn.ac.lk",
+        "uploaded_at": "2026-10-21T09:00:00Z"
+      },
+      "5042b1bb-daaa-5739-b742-308b4ee84a6e": {
+        "id": "5042b1bb-daaa-5739-b742-308b4ee84a6e",
+        "application_id": "a20404a2-eac5-57d6-ad9a-6712c65651b5",
+        "filename": "published-spec.pdf",
+        "file_size": 60,
+        "content_ref": "mem:410867df-e837-5c01-94c4-fd810db5ae6b",
+        "uploaded_by": "director@pdn.ac.lk",
+        "uploaded_at": "2026-06-01T09:00:00Z"
+      },
+      "d14c484b-c144-566a-a603-eee0d3b8136e": {
+        "id": "d14c484b-c144-566a-a603-eee0d3b8136e",
+        "application_id": "377fcf7d-03d8-5102-bbde-0595af178fe4",
+        "filename": "acknowledgement.pdf",
+        "file_size": 56,
+        "content_ref": "mem:d14a04e9-f0dc-5c6e-b250-479b3c75e559",
+        "uploaded_by": "director@pdn.ac.lk",
+        "uploaded_at": "2026-09-25T09:00:00Z"
+      },
+      "274f55b1-2139-521c-b0e1-4257fdc74edf": {
+        "id": "274f55b1-2139-521c-b0e1-4257fdc74edf",
+        "application_id": "8968c680-c9ae-5422-9353-33fa782c0234",
+        "filename": "examination-report.pdf",
+        "file_size": 57,
+        "content_ref": "mem:bdc32dfe-5b1d-5924-aff8-d1cd6680b4dd",
+        "uploaded_by": "director@pdn.ac.lk",
+        "uploaded_at": "2026-10-11T09:00:00Z"
+      },
+      "6e77dc23-7ae0-5e0c-9276-7cc426eec162": {
+        "id": "6e77dc23-7ae0-5e0c-9276-7cc426eec162",
+        "application_id": "b32ba232-bf86-5e0b-b357-0877259ceeff",
+        "filename": "response-evidence.pdf",
+        "file_size": 57,
+        "content_ref": "mem:4fe32f0c-cbfd-56fd-a7cb-369ea5083534",
+        "uploaded_by": "director@pdn.ac.lk",
+        "uploaded_at": "2026-09-01T09:00:00Z"
+      },
+      "f18cc9bd-6b59-5b33-87fe-9cadfd2ea30e": {
+        "id": "f18cc9bd-6b59-5b33-87fe-9cadfd2ea30e",
+        "application_id": "41249d9f-90c7-5424-bfc9-90a1eb93a94d",
+        "filename": "rejection-notice.pdf",
+        "file_size": 56,
+        "content_ref": "mem:c22248ce-dcd3-5c74-bf95-8d8d60ec6fda",
+        "uploaded_by": "director@pdn.ac.lk",
+        "uploaded_at": "2026-09-20T09:00:00Z"
+      },
+      "ded509a7-7c3d-515f-b9e4-33f4667d0940": {
+        "id": "ded509a7-7c3d-515f-b9e4-33f4667d0940",
+        "application_id": "b83521b4-af7f-5b13-8e7c-5a6d83f27412",
+        "filename": "grant-certificate.pdf",
+        "file_size": 49,
+        "content_ref": "mem:b3ce4ec5-b91e-562c-a615-44a18a1dc049",
+        "uploaded_by": "md@pdn.ac.lk",
+        "uploaded_at": "2026-06-01T09:00:00Z"
+      },
+      "81c5b1ed-6110-5cbd-af00-2f2688b0b718": {
+        "id": "81c5b1ed-6110-5cbd-af00-2f2688b0b718",
+        "application_id": "228f848b-8517-5ff5-a86b-2d0be4a0b1bb",
+        "filename": "grant.pdf",
+        "file_size": 61,
+        "content_ref": "mem:d8dfacd8-69e6-5a29-9f15-88e9a7614fdc",
+        "uploaded_by": "md@pdn.ac.lk",
+        "uploaded_at": "2025-06-01T09:00:00Z"
       }
     },
     "contents": {
       "mem:7ceb40ec-6b8b-4812-ab7a-661d6241826d": "JVBERi0xLjQgc3BlYyBmb3Igc29sYXIgbWVtYnJhbmU=",
-      "mem:df3765e1-00dc-41a3-8498-aa49d6ba4d46": "JVBERi0xLjQgZ3JhbnRlZCBxdWFudHVtIHBhdGVudA=="
+      "mem:df3765e1-00dc-41a3-8498-aa49d6ba4d46": "JVBERi0xLjQgZ3JhbnRlZCBxdWFudHVtIHBhdGVudA==",
+      "mem:3985c722-ebe9-5b13-af7f-dc805637ef28": "JVBERi0xLjQgRmlsZWQgc3BlY2lmaWNhdGlvbiBmb3IgU21hcnQgR3JpZCBMb2FkIEJhbGFuY2Vy",
+      "mem:410867df-e837-5c01-94c4-fd810db5ae6b": "JVBERi0xLjQgUHVibGlzaGVkIHNwZWNpZmljYXRpb24gZm9yIExvdy1Db3N0IFdhdGVyIFB1cmlmaWVy",
+      "mem:d14a04e9-f0dc-5c6e-b250-479b3c75e559": "JVBERi0xLjQgTklQTyBhY2tub3dsZWRnZW1lbnQgZm9yIEJhbmFuYSBGaWJyZSBDb21wb3NpdGU=",
+      "mem:bdc32dfe-5b1d-5924-aff8-d1cd6680b4dd": "JVBERi0xLjQgRXhhbWluYXRpb24gcmVwb3J0IGZvciBSaWNlIEh1c2sgQmlvY2hhciBSZWFjdG9y",
+      "mem:4fe32f0c-cbfd-56fd-a7cb-369ea5083534": "JVBERi0xLjQgUmVzcG9uc2UgZXZpZGVuY2UgZm9yIEJhdHRlcnkgVGhlcm1hbCBNYW5hZ2VtZW50",
+      "mem:c22248ce-dcd3-5c74-bf95-8d8d60ec6fda": "JVBERi0xLjQgTklQTyByZWplY3Rpb24gbm90aWNlIGZvciBBdXRvbWF0ZWQgVGVhIFBsdWNrZXI=",
+      "mem:b3ce4ec5-b91e-562c-a615-44a18a1dc049": "JVBERi0xLjQgR3JhbnQgY2VydGlmaWNhdGUgZm9yIEh5YnJpZCBTb2xhciBEcnllcg==",
+      "mem:d8dfacd8-69e6-5a29-9f15-88e9a7614fdc": "JVBERi0xLjQgR3JhbnQgY2VydGlmaWNhdGUgZm9yIENvY29udXQgU2hlbGwgQWN0aXZhdGVkIENhcmJvbg=="
     }
   }
 }

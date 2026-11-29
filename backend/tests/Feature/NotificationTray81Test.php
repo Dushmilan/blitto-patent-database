@@ -65,3 +65,20 @@ it('shows unread only by default and all with view=all', function () {
         ->assertSee('Unread item')
         ->assertSee('Read item');
 });
+
+it('renders own notification detail and 404s for others', function () {
+    $mine = makeTray81Notification('mine@pdn.ac.lk', 'My detail', '2026-10-31 09:00:00');
+    $theirs = makeTray81Notification('theirs@pdn.ac.lk', 'Not mine', '2026-10-31 09:00:00');
+
+    $viewer = User::factory()->create(['email' => 'mine@pdn.ac.lk']);
+
+    $this->actingAs($viewer)
+        ->get("/notifications/{$mine->id}")
+        ->assertOk()
+        ->assertSee('My detail')
+        ->assertSee('Body of My detail');
+
+    $this->actingAs($viewer)
+        ->get("/notifications/{$theirs->id}")
+        ->assertNotFound();
+});

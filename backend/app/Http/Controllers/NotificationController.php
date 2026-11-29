@@ -8,6 +8,7 @@ use Illuminate\Http\JsonResponse;
 use Illuminate\Http\RedirectResponse;
 use Illuminate\Http\Request;
 use Illuminate\Http\Response;
+use Illuminate\View\View;
 
 /**
  * JSON parity with the reference SPA's `GET /notifications`, plus the summary
@@ -36,6 +37,21 @@ final class NotificationController extends Controller
                     'sent_at' => $notification->sent_at,
                 ])
                 ->values(),
+        ]);
+    }
+
+    public function show(Request $request, NotificationFeed $feed, string $notificationId): View
+    {
+        $notification = $feed->findForUser($request->user(), $notificationId);
+
+        abort_if($notification === null, 404);
+
+        return view('notifications.show', [
+            'viewer' => $request->user(),
+            'notification' => $notification,
+            'notificationInboxRoute' => $request->user()->role === 'user'
+                ? 'portal.notifications.index'
+                : 'admin.notifications.index',
         ]);
     }
 

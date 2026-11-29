@@ -41,6 +41,11 @@ Route::get('/notifications/summary', [NotificationController::class, 'summary'])
     ->middleware('auth')
     ->name('notifications.summary');
 
+Route::get('/notifications/{notificationId}', [NotificationController::class, 'show'])
+    ->whereUuid('notificationId')
+    ->middleware('auth')
+    ->name('notifications.show');
+
 Route::post('/notifications/read', [NotificationController::class, 'markRead'])
     ->middleware('auth')
     ->name('notifications.read');

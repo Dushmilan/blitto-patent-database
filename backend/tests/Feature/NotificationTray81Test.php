@@ -46,3 +46,22 @@ it('returns unread-first capped rows for the popover', function () {
 
     expect($rows->pluck('subject')->all())->toBe(['Newer unread', 'Older unread', 'Newest read']);
 });
+
+it('shows unread only by default and all with view=all', function () {
+    makeTray81Notification('md@pdn.ac.lk', 'Unread item', '2026-10-31 09:00:00');
+    makeTray81Notification('md@pdn.ac.lk', 'Read item', '2026-10-31 10:00:00', '2026-10-31 11:00:00');
+
+    $viewer = User::factory()->md()->create(['email' => 'md@pdn.ac.lk']);
+
+    $this->actingAs($viewer)
+        ->get('/admin/notifications')
+        ->assertOk()
+        ->assertSee('Unread item')
+        ->assertDontSee('Read item');
+
+    $this->actingAs($viewer)
+        ->get('/admin/notifications?view=all')
+        ->assertOk()
+        ->assertSee('Unread item')
+        ->assertSee('Read item');
+});

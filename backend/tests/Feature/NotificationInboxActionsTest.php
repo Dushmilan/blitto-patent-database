@@ -105,7 +105,7 @@ it('shows read, unread and delete controls in the staff inbox', function () {
     $viewer = User::factory()->md()->create(['email' => 'md@pdn.ac.lk']);
 
     $this->actingAs($viewer)
-        ->get('/admin/notifications')
+        ->get('/admin/notifications?view=all')
         ->assertOk()
         ->assertSee('Mark as read')
         ->assertSee('Mark as unread')
@@ -139,7 +139,7 @@ it('marks unread rows in the inbox and leaves read rows plain', function () {
     $viewer = User::factory()->md()->create(['email' => 'md@pdn.ac.lk']);
 
     $this->actingAs($viewer)
-        ->get('/admin/notifications')
+        ->get('/admin/notifications?view=all')
         ->assertOk()
         ->assertSee('Unread')
         ->assertSee('Mark as unread');

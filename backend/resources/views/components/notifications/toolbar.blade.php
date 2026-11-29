@@ -1,7 +1,13 @@
-@props(['unreadCount' => 0, 'totalCount' => 0])
+@props(['unreadCount' => 0, 'totalCount' => 0, 'view' => 'unread'])
 
 @if ($unreadCount > 0 || $totalCount > 0)
     <div class="flex flex-wrap items-center justify-end gap-4">
+        @if ($view === 'all')
+            <a href="{{ url()->current() }}" class="text-body-sm text-ink underline">Hide read</a>
+        @else
+            <a href="{{ url()->current().'?view=all' }}" class="text-body-sm text-ink underline">Show read</a>
+        @endif
+
         @if ($unreadCount > 0)
             <form method="POST" action="{{ route('notifications.read') }}">
                 @csrf

@@ -6,11 +6,15 @@
                 <p class="mt-1 text-body-sm text-steel">Document requests and system updates, newest first.</p>
             </div>
 
-            <x-notifications.toolbar :unread-count="$unreadCount" :total-count="$totalCount" />
+            <x-notifications.toolbar :unread-count="$unreadCount" :total-count="$totalCount" :view="$view" />
         </div>
 
         @if ($notifications->isEmpty())
-            <x-ui.empty-state title="No notifications yet." description="Document requests and system updates will appear here." />
+            @if ($totalCount === 0)
+                <x-ui.empty-state title="No notifications yet." description="Document requests and system updates will appear here." />
+            @else
+                <x-ui.empty-state title="You're all caught up." description="No unread notifications. Show read to revisit earlier updates." />
+            @endif
         @else
             <ul class="space-y-4">
                 @foreach ($notifications as $notification)

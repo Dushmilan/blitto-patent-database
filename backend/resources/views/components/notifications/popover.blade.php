@@ -1,8 +1,11 @@
 @props(['notifications', 'inboxRoute'])
 
 <div
+    id="notification-popover"
     data-notification-popover
     hidden
+    role="dialog"
+    aria-label="Notifications"
     class="fixed inset-x-4 top-16 z-50 rounded-card border border-hairline bg-canvas shadow-lg sm:absolute sm:inset-x-auto sm:right-0 sm:top-12 sm:w-96"
 >
     <div class="flex items-center justify-between border-b border-hairline-soft px-4 py-3">

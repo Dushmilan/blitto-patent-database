@@ -120,3 +120,16 @@ it('exposes auto-mark hook on unread detail', function () {
         ->assertOk()
         ->assertDontSee('data-auto-mark-read', false);
 });
+
+it('exposes dialog semantics on the popover', function () {
+    makeTray81Notification('md@pdn.ac.lk', 'Popover a11y', '2026-10-31 09:00:00');
+
+    $viewer = User::factory()->md()->create(['email' => 'md@pdn.ac.lk']);
+
+    $this->actingAs($viewer)
+        ->get('/admin/notifications')
+        ->assertOk()
+        ->assertSee('role="dialog"', false)
+        ->assertSee('aria-label="Notifications"', false)
+        ->assertSee('aria-controls="notification-popover"', false);
+});

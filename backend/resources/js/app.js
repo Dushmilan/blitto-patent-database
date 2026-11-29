@@ -90,9 +90,14 @@ if (notificationAutoMark) {
 }
 
 if (notificationBell && notificationPopover) {
+    const setExpanded = (open) => {
+        notificationBell.setAttribute('aria-expanded', String(open));
+    };
+
     notificationBell.addEventListener('click', (event) => {
         event.preventDefault();
         notificationPopover.hidden = ! notificationPopover.hidden;
+        setExpanded(! notificationPopover.hidden);
     });
 
     document.addEventListener('click', (event) => {
@@ -102,12 +107,14 @@ if (notificationBell && notificationPopover) {
 
         if (! event.target.closest('[data-notification-popover]') && ! event.target.closest('[data-notification-bell]')) {
             notificationPopover.hidden = true;
+            setExpanded(false);
         }
     });
 
     document.addEventListener('keydown', (event) => {
         if (event.key === 'Escape' && ! notificationPopover.hidden) {
             notificationPopover.hidden = true;
+            setExpanded(false);
             notificationBell.focus({ preventScroll: true });
         }
     });

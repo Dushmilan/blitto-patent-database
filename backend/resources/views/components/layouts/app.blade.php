@@ -58,6 +58,8 @@
                             href="{{ route($notificationInboxRoute) }}"
                             class="relative inline-flex h-10 w-10 items-center justify-center rounded-pill text-steel hover:bg-surface hover:text-ink"
                             aria-label="Notifications, {{ $unreadNotificationCount }} unread"
+                            aria-expanded="false"
+                            aria-controls="notification-popover"
                             data-notification-bell
                             data-unread="{{ $unreadNotificationCount }}"
                             data-notification-endpoint="{{ route('notifications.summary') }}"
